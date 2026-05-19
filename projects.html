@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+<style>
+
+    body::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+   background-image: url('https://wallpapers.com/images/hd/professional-background-2cmtz5pbgubk31mg.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    z-index: -1; 
+    animation: bg 10s infinite alternate ease-in-out;
+}
+
+@keyframes bg{
+    0% {
+        transform: scale(1);
+    }
+    100% {
+        transform: scale(1.5); 
+    }
+}
+    .imghov{
+        overflow:hidden;
+        cursor:pointer;
+    }
+   .buttons{
+    position:absolute;
+    top:50%;
+    left:40%;
+    opacity:0;
+    transition: 0.3s;
+
+   }
+   .imghov:hover .buttons{
+    opacity:1;
+   }
+   .imghov:hover{
+      transform: scale(1.1);
+      transition: 0.6s;
+   }
+
+   @media (min-width:991px){
+       .head{
+        margin-left:300px;
+        margin-top:70px;
+       }
+       .foot{
+            margin-left:750px;
+            padding:50px 0;
+            margin-bottom: 0;
+        }
+   }
+
+   @media (max-width:992px){
+       .head{
+        margin-left:20px;
+        margin-top:30px;
+       }
+           .foot{
+            margin-left:10px;
+            padding:30px 0;
+            margin-bottom:0;
+           }
+         .psy{
+            font-size:12px;
+         }
+   }
+</style>
+</head>
+<body>
+    <div id="adv-con"></div>
+
+    <section class="head">
+        <div class="container">
+            <section style="background-color: #0A192F; margin-bottom: 30px;">
+            <div class="row">
+                <div class="col-md-5" style="margin-bottom:70px;">
+                    <div class="position-relative imghov">
+                    <img src="https://mobiplus.co/wp-content/uploads/2023/04/002.jpg"  class=" mt-5 ms-4" height="300px" width="100%">
+                    <button class="btn btn-success buttons"><a href="#" class="text-decoration-none text-light">View Casestudy</a></button>    
+                </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="d-flex flex-column" style="margin-top:20px;">
+                    <h2 class="text-danger text-center mt-5">SMART SHOPPING ASSISTANT</h2>
+                    <p class="text-dark text-center">
+                        <li class="ms-5 mb-2 text-light">Developed an intelligent shopping assistant using machine learning models such as LSTM and Prophet to predict product prices over time.</li>
+                        <li class="ms-5 mb-2 text-light">Integrated web scraping techniques to collect real-time product data and provide accurate recommendations and forecasts.</li>
+                        <li class="ms-5 mb-2 text-light">Designed a user-friendly web interface that helps users make informed purchasing decisions based on price trends and insights.</li></p>
+                </div>
+                </div>
+            </div>
+            </section>
+
+
+                      <section style="background-color: #0A192F;margin-bottom: 30px;">
+            <div class="row">
+                <div class="col-md-6" style="margin-bottom:70px;">
+                         <div class="d-flex flex-column" style="margin-top:20px;">
+                    <h2 class="text-danger text-center mt-5">BIPOLAR DISORDER TREATMENT PREDICTION</h2>
+                    <p class="text-light text-center">
+                        <li class="ms-5 mb-2 text-light">Built a machine learning-based system to predict patient treatment response using medical report data.</li>
+                        <li class="ms-5 mb-2 text-light">Focused on analyzing patterns and features from input data to classify patient response levels, supporting early decision-making in healthcare.</li>
+                        <li class="ms-5 mb-2 text-light">Aimed to improve the reliability of treatment prediction and assist healthcare professionals with data-driven insights.</li></p>
+                </div>
+                  
+                </div>
+                <div class="col-md-5">
+                 <div class="position-relative imghov">
+                    <img src="https://www.uwo.ca/bmi/research/research_facility/fNIRS.jpg" class=" mt-5 ms-4" height="300px" width="100%">
+                    <button class="btn btn-success buttons"><a href="#" class="text-decoration-none text-light">View Casestudy</a></button>    
+                </div>
+                </div>
+            </div>
+            </section>
+
+
+             <section style="background-color: #0A192F; margin-bottom: 30px;">
+            <div class="row">
+                <div class="col-md-5" style="margin-bottom:70px;">
+                    <div class="position-relative imghov">
+                    <img src="https://www.mindinventory.com/blog/wp-content/uploads/2023/10/ai-in-healthcare-industry.webp"  class=" mt-5 ms-4" height="300px" width="100%">
+                    <button class="btn btn-success buttons"><a href="#" class="text-decoration-none text-light">View Casestudy</a></button>    
+                </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="d-flex flex-column" style="margin-top:20px;">
+                    <h2 class="text-danger text-center mt-5">AI HEALTHCARE VOICE CHATBOT</h2>
+                    <p class="text-light text-center">
+                        <li class="ms-5 mb-2 text-light">Developed a voice-enabled AI chatbot to assist rural users in accessing healthcare services and connecting with doctors online.</li>
+                        <li class="ms-5 mb-2 text-light">Implemented using HTML, CSS, JavaScript, Spring Boot, and MongoDB to handle both frontend interaction and backend processing.</li>
+                        <li class="ms-5 mb-2 text-light">Designed the system to be user-friendly and accessible, providing a simple interface for voice-based communication.</li></p>
+                </div>
+                </div>
+            </div>
+            </section>
+
+
+            
+                      <section style="background-color: #0A192F;margin-bottom: 30px;">
+            <div class="row">
+                <div class="col-md-6" style="margin-bottom:70px;">
+                         <div class="d-flex flex-column" style="margin-top:20px;">
+                    <h2 class="text-danger text-center mt-5">AI CONTENT GENERATOR</h2>
+                    <p class="text-light text-center">
+                        <li class="ms-5 mb-2 text-light">Created a web-based application that generates text content dynamically based on user input using AI techniques.</li>
+                        <li class="ms-5 mb-2 text-light">Designed to assist users in producing structured and relevant content quickly, improving productivity and efficiency.</li>
+                        <li class="ms-5 mb-2 text-light">Focused on building an intuitive interface that allows easy interaction and instant content generation.</li></p>
+                </div>
+                  
+                </div>
+                <div class="col-md-5">
+                 <div class="position-relative imghov">
+                    <img src="https://narrato.io/blog/wp-content/uploads/2024/07/0468c5ec0bf1bf44b4a37746c257e894_17_50_32_24_07_2024.png" class=" mt-5 ms-4" height="300px" width="100%">
+                    <button class="btn btn-success buttons"><a href="#" class="text-decoration-none text-light">View Casestudy</a></button>    
+                </div>
+                </div>
+            </div>
+            </section>
+
+
+                       <section style="background-color: #0A192F; margin-bottom: 30px;">
+            <div class="row">
+                <div class="col-md-5" style="margin-bottom:70px;">
+                    <div class="position-relative imghov">
+                    <img src="https://www.coursera.support/sfc/servlet.shepherd/version/renditionDownload?rendition=THUMB720BY480&versionId=0688W00000jcgIN&operationContext=CHATTER&contentId=05T8W00002CF9kq"  class=" mt-5 ms-4" height="300px" width="100%">
+                    <button class="btn btn-success buttons"><a href="#" class="text-decoration-none text-light">View Casestudy</a></button>    
+                </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="d-flex flex-column" style="margin-top:20px;">
+                    <h2 class="text-danger text-center mt-5">STUDENTS NOTES UPLOADING WEB APP</h2>
+                    <p class="text-lighttext-center">
+                        <li class="ms-5 mb-2 text-light">Developed a secure web application for uploading, storing, and sharing study materials among users.</li>
+                        <li class="ms-5 mb-2 text-light"> Implemented Firebase Authentication for user login and Firebase Storage for handling file uploads securely.</li>
+                        <li class="ms-5 mb-2 text-light">Integrated a real-time database to manage notes efficiently and ensure quick access and updates.</li></p>
+                </div>
+                </div>
+            </div>
+            </section>
+
+        </div>
+
+
+    </section>
+
+   
+<footer style="background-color: lightgray;" >
+        <p class="text-dark foot  psy" >Reach me through<strong>ranganayagi2005@gmail.com</strong></p>
+    </footer>
+
+    
+</body>
+<script>
+   fetch('advnavbar.html')
+      .then(response=>response.text())
+    .then(data=>{document.getElementById("adv-con").innerHTML=data;
+
+    });
+    </script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</html>

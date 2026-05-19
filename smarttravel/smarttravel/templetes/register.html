@@ -1,0 +1,58 @@
+<html>
+<head>
+<style>
+body{
+display:flex;
+align-items:center;
+justify-content:center;
+flex-direction:column;
+height:90vh;
+background-color:white;
+}
+h1{
+color:red;
+font-size:50px;
+}
+button{
+display:block;
+margin:auto;
+
+}
+
+</style>
+</head>
+<script>
+function formvalidation(){
+var email=document.getElementById("email").value;
+var password=document.getElementById("password").value;
+
+if(email==""){
+alert("please enter emailid");
+return false;
+}
+
+if(password==""){
+alert("please enter valid password");
+return false;
+}
+
+else
+alert("registration successful");
+
+window.location.href="forms.html";
+return false;
+}
+</script>
+<body>
+<h1>REGISTRATION FORM</h1>
+<form onsubmit="return formvalidation()">
+<label for=text><h3>EMAIL ID:</h3></label>
+<input type=name id="email" placeholder=name><br><br>
+
+<label for=password><h3>PASSWORD:</h3></label>
+<input type=password id="password" placeholder=password><br><br>
+<button onclick="submit"><center>submit</center></button>
+</form>
+
+</body>
+</html>

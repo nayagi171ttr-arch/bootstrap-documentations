@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+<style>
+    :root{
+        --nippon-blue:darkblue;
+    }
+    body{
+        margin:0;
+        padding:0
+    }
+
+   
+  
+   .ms-5{
+    margin-left: 70px !important;
+   }
+   .bgimg{
+    background: url('https://www.manufacturingtodayindia.com/cloud/2023/03/05/nippon-paint-scaled.jpg');
+background-size: cover;         
+    background-position: center;   
+    display:flex;
+    align-items:center;
+    
+    min-height: 100vh;            
+    width: 100%;
+    top:0;
+   }
+   .hero{
+    background-color: #9c2553 !important;
+   }
+   .solution{
+    background-color: var(--nippon-blue);
+   }
+.col-md-6 .row div {
+    perspective: 1000px;
+    position: relative;
+    width: 250px; 
+    height: 350px; 
+}
+.col-md-6 .row img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    backface-visibility: hidden;
+    transition: transform 0.6s ease-in-out;
+}
+.col-md-6 .row img:nth-child(1) {
+    z-index: 2;
+    transform: rotateX(0deg);
+}
+.col-md-6 .row img:nth-child(2) {
+    transform: rotateX(-180deg);
+}
+.col-md-6 .row div:hover img:nth-child(1) {
+    transform: rotateX(180deg);
+}
+.col-md-6 .row div:hover img:nth-child(2) {
+    transform: rotateX(0deg);
+}
+</style>
+</head>
+<body>
+    
+    <div id="navbar-container" class="sticky-top"></div>
+
+  <div id="nipponbg" class="carousel slide carousel-fade" data-bs-ride="true">
+      <div class="carousel-indicators">
+    <button type="button" data-bs-target="#nipponbg" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#nipponbg" data-bs-slide-to="1" aria-label="Slide 2"></button>
+    <button type="button" data-bs-target="#nipponbg" data-bs-slide-to="2" aria-label="Slide 3"></button>
+    <button type="button" data-bs-target="#nipponbg" data-bs-slide-to="3" aria-label="Slide 2"></button>
+    <button type="button" data-bs-target="#nipponbg" data-bs-slide-to="4" aria-label="Slide 3"></button>
+    <button type="button" data-bs-target="#nipponbg" data-bs-slide-to="5" aria-label="Slide 2"></button>
+    
+  </div>
+  <div class="carousel-inner">
+    <div class="carousel-item active" data-bs-interval="10000">
+      <img src="https://nipponpaint.co.in/wp-content/uploads/2024/09/nippon-paint-weatherbond8-1.jpg" class="d-block w-100" alt="8 revolution">
+    </div>
+    <div class="carousel-item" data-bs-interval="2000">
+      <img src="https://nipponpaint.co.in/wp-content/uploads/2024/09/Weatherbond-Advance-Exterior-Wall-Paint-Nippon-min.jpg" class="d-block w-100" alt="booknow">
+    </div>
+    <div class="carousel-item" data-bs-interval="2000">
+      <img src="https://pimwp.s3-accelerate.amazonaws.com/2021/02/heroArtboard-1-2.jpg" class="d-block w-100" alt="ultrapro">
+    </div>
+    <div class="carousel-item" data-bs-interval="2000">
+      <img src="https://media.architecturaldigest.com/photos/60f71913fab1f0d669657689/16:9/w_2560%2Cc_limit/AD0421_MARTIN_1.jpeg" class="d-block w-100" alt="ultrapro">
+    </div>
+    <div class="carousel-item" data-bs-interval="2000">
+      <img src="https://cdn.dribbble.com/userupload/9447552/file/original-35514e9d189c0a0a9e08955062301a22.jpg" class="d-block w-100" alt="ultrapro">
+    </div>
+    <div class="carousel-item" data-bs-interval="2000">
+      <img src="https://nipponpaint.co.in/wp-content/uploads/2024/09/germs-on-the-wall-goodbye-to-them-nippon-paint-1.jpg" class="d-block w-100" alt="ultrapro">
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#nipponbg" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#nipponbg" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+
+   
+
+<section class="hero">
+    <div class="container">
+  <div class="h2 text-center text-light fw-bold pt-5 pb-2">OUR PRODUCTS</div>
+  <p class="h6 text-light">No matter what the wall is, Nippon Paint perfectly colours the surface and also satisfies every taste. Our products are the ideal concoction of innovation and beauty. We have got the right paint to complete your look. Browse through our extensive collection of emulsions (for both interiors & exteriors), enamels, undercoats for a wide range of surfaces from cement to metal to wood.</p>
+<div class="d-flex justify-content-center mt-3"> 
+<a href="#" class="btn border border-light rounded-pill ">view All</a>
+</div> 
+<div class="d-flex justify-content-center mt-5 p-5">
+<img src="https://nipponpaint.co.in/wp-content/uploads/2024/09/our-product-1-2-1024x376.png" width="1000px" height="300px">
+</div>
+</div>
+</section>
+
+<section class="solution">
+    <div class="container">
+      <div class="h2 text-center text-light fw-bold pt-5 pb-2">OUR SOLUTIONS</div>
+  <p class="h6 text-light text-center">NIPPON PAINT NEO is the complete painting solution to your dream houses.Corporate offices,and housing structures.Get in touch with us with your  queries and get consultations with out experts for your projects.</p>  
+    
+   <div class="row justify-content-between align-items-center">
+    <div class="col-md-5">
+        <div class="d-flex flex-column">
+            <img src="https://www.pngall.com/wp-content/uploads/15/Paint-Logo-PNG-Picture.png">
+               <div class="d-flex justify-content-center">
+                <img src="https://nipponpaint.co.in/wp-content/uploads/2024/09/no-cost-emi-painting-service-2.png" width="200px" height="200px">
+           </div> 
+        </div>
+        </div>
+
+        
+                <div class="col-md-7">
+                <div class="row g-5">
+                    
+                    <div class="col-4">
+                        <div class="d-flex flex-column align-items-center">
+                            <img src="https://nipponpaint.co.in/wp-content/uploads/2024/09/no-cost-emi-painting-service-2.png" width="auto" height="50px" class="img-fluid mb-2" style="height: 90px; width: auto;">
+                            <span class="small text-light">No Cost EMI</span>
+                        </div>
+                    </div>
+
+                    <div class="col-6 col-md-4">
+                        <div class="d-flex flex-column align-items-center">
+                            <img src="https://inspiredbyyou.nipponpaintdecor.com/assets/img/ci/index/user/pic/img-mascot.png?v22" width="auto" height="50px" class="img-fluid mb-2" style="height: 90px; width: auto;">
+                            <span class="small text-light">100% dust free process</span>
+                        </div>
+                    </div>
+
+                    <div class="col-4">
+                        <div class="d-flex flex-column align-items-center">
+                            <img src="https://static.vecteezy.com/system/resources/thumbnails/071/025/934/small/yellow-emoji-holding-red-flower-rendering-with-cute-smiling-expression-on-transparent-background-png.png" width="auto" height="50px" class="img-fluid mb-2" style="height: 90px; width: auto;">
+                            <span class="small text-light">Expert color consultancy</span>
+                        </div>
+                    </div>
+
+                    <div class="col-4">
+                        <div class="d-flex flex-column align-items-center">
+                            <img src="https://neo.nipponpaint.co.in/_next/image?url=https%3A%2F%2Fviva-aqaba.s3.ap-south-1.amazonaws.com%2Fnippon-neo%2Fstaging%2F9_f16193c184.png&w=2048&q=75" width="auto" height="50px" class="img-fluid mb-2" style="height: 90px; width: auto;">
+                            <span class="small text-light">Professional Trained painters</span>
+                        </div>
+                    </div>
+
+                    <div class="col-4">
+                        <div class="d-flex flex-column align-items-center">
+                            <img src="https://images.free3d.com/imgd/l4687-cartooon-character-rigged-45209.png" width="50px" height="50px" class="img-fluid mb-2" style="height: 90px; width: auto;">
+                            <span class="small text-light">On time completion</span>
+                        </div>
+                    </div>
+
+                    <div class="col-4">
+                        <div class="d-flex flex-column align-items-center">
+                            <img src="https://png.pngtree.com/png-clipart/20240714/original/pngtree-cheerful-cartoon-character-with-red-body-and-yellow-star-png-image_15556846.png" width="auto" height="50px" class="img-fluid mb-2" style="height: 90px; width: auto;">
+                            <span class="small text-light">Transparent pricing</span>
+                        </div>
+                    </div> 
+            </div>
+        </div>
+    </div>
+    <div class="d-flex justify-content-center p-5">
+    <button class="btn border border-outline-light text-light rounded-pill mt-5  ">Get In Touch</button>
+    </div>
+   </div>
+</div>
+</section>
+
+
+
+<section class="cards bg-info">
+    <div class="h4 text-center p-5 mb-5">TRENDS AND INSPIRATIONS</div>
+    <div class="container">
+        <div class="row g-4">
+            <div class=" card col-2 ms-5 me-5 mb-5">
+                <img src="https://cdn.shopify.com/s/files/1/0557/6989/0994/files/YesColours_Serene_Blue_painted_bedroom_1024x1024.jpg?v=1678384667" height="100%" >
+            </div>
+            <div class=" card col-2 ms-2 me-5 mb-5" >
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOOJnhEZEKCzUkl0s_piND6BPS0SvW67kT3w&s" height="100%" >
+            </div>
+            <div class=" card col-2 ms-2 me-5 mb-5" >
+                <img src="https://5.imimg.com/data5/ANDROID/Default/2022/6/FV/RX/HG/91277471/product-jpeg-500x500.jpg" height="100%" >
+            </div>
+            <div class=" card col-2 ms-2 me-5 mb-5" >
+                <img src="https://thumbs.dreamstime.com/b/slim-girl-sneezing-tissue-paper-13476410.jpg" height="100%">
+            </div>
+             <div class=" card col-2 ms-5 me-5 mb-5" >
+                <img src="https://i.pinimg.com/736x/28/b4/c5/28b4c55bb9a421c1ce9daae573454812.jpg" height="100%" >
+            </div>
+             <div class=" card col-2 ms-2 me-4 mb-5">
+                <img src="https://i.pinimg.com/236x/63/4d/0e/634d0efde6420028875e3a6ff7b7e3be.jpg" height="100%">
+            </div>
+                <div class=" card col-2 ms-2 me-4 mb-5">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4LWmfzKt_QlZ196X5zgBgUhb4pfcgBKIBDg&s" height="100%">
+            </div>
+                <div class=" card col-2 ms-2 me-4 mb-5">
+                <img src="https://img.freepik.com/premium-photo/detached-residential-house-bright-sunny-autumn-day_769578-1863.jpg?semt=ais_incoming&w=740&q=80" height="100%" width="100%" >
+            </div>
+        </div>
+        <div class="d-flex justify-content-center gap-5 p-5 pb-5">
+        <button class="btn border border-outline-primary rounded-pill mb-5">More trend</button>
+        <button class="btn border border-outline-primary rounded-pill mb-5">More Inspiration</button>
+        </div>
+    </div>
+</section>
+
+<section class="bg-success">
+<div class="container">
+    <div class="row g-5">
+        <div class="col-md-6">
+            <h4 class="d-flex align-items-center text-light p-5 ms-5">FREQUENTLY ASKED QUESTION</h2>
+
+                <div class="accordion" id="accordionExample">
+  <div class="accordion-item m-2">
+    <h2 class="accordion-header">
+      <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+        Why should I use Nippon Paint?
+      </button>
+    </h2>
+    <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#accordionExample">
+      <div class="accordion-body">
+     Nippon Paint’s unique range of products not only caters to your aesthetic needs but also to your functional needs. Besides having a wide range of colours, Nippon Paint offers specialty products such as anti-bacterial paint and low-odour paint.
+      </div>
+    </div>
+  </div>
+  <div class="accordion-item m-2">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+        How is Nippon Paint different from others?
+      </button>
+    </h2>
+    <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+      <div class="accordion-body">
+      Nippon Paint’s core focus is on green technology. We make and sell paints that are not only technologically advanced but also environment friendly
+      </div>
+    </div>
+  </div>
+  <div class="accordion-item m-2">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+       Why should I paint my home?
+      </button>
+    </h2>
+    <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+      <div class="accordion-body">
+        Wall surfaces chip and crack, metals rust and corrode, while wooden furniture and doors get warped and scratched. Different paints have distinctive, specific properties that prevent, or delay destruction to the surface. The paint forms a protective layer around the substrate, keeping it safe from damage
+      </div>
+    </div>
+  </div>
+</div>
+<div class="accordion " id="accordionExample">
+  <div class="accordion-item m-2">
+    <h2 class="accordion-header">
+      <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFour" aria-expanded="true" aria-controls="collapseOne">
+       What is Eco-friendly paint?
+      </button>
+    </h2>
+    <div id="collapseFour" class="accordion-collapse collapse show" data-bs-parent="#accordionExample">
+      <div class="accordion-body">
+       What many people do not know is that most paints have dangerous compounds in them called volatile organic compounds (VOCs). These compounds evaporate at room temperature and gives off gasses that cause nausea, dizziness, eye irritation, and even heart, lung, or kidney damage. Sometimes even cancer. Paint that smells strongly usually contains VOCs. Paints that do not have VOCs like Nippon Paint’s Odour-less AirCare are called eco-friendly paints.
+      </div>
+    </div>
+  </div>
+  <div class="accordion-item m-2">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFive" aria-expanded="false" aria-controls="collapseTwo">
+        Best season to paint my home?
+      </button>
+    </h2>
+    <div id="collapseFive" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+      <div class="accordion-body">
+        For exteriors, the best time to paint is when the weather is pleasant, without risk of high humidity or rain on the horizon. It is best to avoid painting in extreme temperatures and humid conditions. For interiors, there are no such restrictions − an ambient temperature in-home and outside is best. It is best to have some ventilation during and immediately after painting in order to dissipate fumes, and also help with drying.
+      </div>
+    </div>
+  </div>
+  <div class="accordion-item m-2">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSix" aria-expanded="false" aria-controls="collapseThree">
+     How frequently should I paint my home?
+      </button>
+    </h2>
+    <div id="collapseSix" class="accordion-collapse collapse p-5" data-bs-parent="#accordionExample">
+      <div class="accordion-body">
+        About once every 3 years is recommended for interiors and once every 4 to 7 years for exteriors. Nippon’s Sumo has a life of 4 years while Weatherbond lasts up to 7 years. Interior paints, when maintained well, can last for up to 7 years
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="d-flex justify-content-center m-5">
+     <button class="btn rounded-pill border border-2 border-light text-light">More FAQs</button>
+</div>
+        </div>
+
+        <div class="col-md-6">
+            <h4 class="text-light d-flex align-items-center justify-content-center p-5">FEATURED ARTICLE</h3>
+            <div class="row ">
+                <div class="col-md-6 me-2">
+                    <img src="https://i.pinimg.com/236x/ac/f3/a0/acf3a09ed041221e209550374ae5a7af.jpg" width="250px" height="350px">
+                     <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOOJnhEZEKCzUkl0s_piND6BPS0SvW67kT3w&s"width="250px" height="350px"  >
+                </div>
+                <div class="col-md-6 ms-3">
+                    <img src="https://pc.nipponpaint.com/wp-content/uploads/PC-Colour-Selection.jpg" width="250px" height="350px">
+                     <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8TKATjCN9rAQxdY2B2dzDnOJWhi-9C0Bh-Q&s"width="250px" height="350px">
+                </div>
+            </div>
+            
+<div class="d-flex justify-content-center m-5">
+     <button class="btn rounded-pill border border-2 border-light text-light">View All</button>
+</div>
+ </div>
+</div>
+</div>
+</div>
+</section>
+
+<div id="bottom-container"></div>
+
+
+<script>
+    fetch('bottom.html')
+    .then(response => response.text())
+    .then(data=> { 
+        document.getElementById('bottom-container').innerHTML =data;
+    });
+</script>
+
+<script>
+        fetch('navbar.html')
+            .then(response => response.text())
+            .then(data => {
+                document.getElementById('navbar-container').innerHTML = data;
+            });
+    </script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,176 @@
+<html>
+<head>
+<style>
+body{
+display:flex;
+align-items:center;
+justify-content:center;
+flex-direction:column;
+background-color:pink;
+}
+h2{
+font-size:20px;
+color:purple;
+}
+h1{
+font-size:40px;
+color:blue;
+}
+.formbox{
+width:500px;
+padding:20px;
+border:2px solid black;
+border-radius:10px;
+background-color:white;
+box-shadow:0px 0px 10px gray;
+}
+button{
+margin:auto;
+display:block;
+}
+</style>
+
+<script>
+function formvalidation(){
+var name=document.getElementById("name").value;
+var phone=document.getElementById("phone").value;
+var email=document.getElementById("email").value;
+var age=document.getElementById("age").value;
+
+if(name==""){
+alert("enter proper details");
+return false;
+}
+if(phone==""){
+alert("enter proper details");
+return false;
+}
+if(email==""){
+alert("enter proper details");
+return false;
+}
+if(age==""){
+alert("enter proper details");
+return false;
+}
+else{
+alert("form submitted successfully");
+return true;
+}
+}
+</script>
+
+</head>
+
+<body>
+
+<h1>!!! MAKE YOUR TRIP WITH US !!!</h1><hr>
+
+<div class="formbox">
+
+<form method="POST" action="/book/" onsubmit="return formvalidation()">
+{% csrf_token %}
+
+<h2>Personal details</h2><hr>
+
+<label>NAME:</label>
+<input type="text" id="name" name="name" placeholder="enter your name"><br><br>
+
+<label>PHONE NO:</label>
+<input type="number" id="phone" name="phone" placeholder="enter your number"><br><br>
+
+<label>EMAIL ID:</label>
+<input type="text" id="email" name="email" placeholder="enter your mailid"><br><br>
+
+<label>AGE:</label>
+<input type="number" id="age" name="age" placeholder="enter your age"><br><br>
+
+
+<h2>Destination details</h2><hr>
+
+<label>Select your destination:</label>
+<input type="text" name="destination" placeholder="enter place"><br><br>
+
+<label>Travel type:</label>
+<input type="radio" name="travel_type" value="Adventure">Adventure
+<input type="radio" name="travel_type" value="Relaxation">Relaxation
+<input type="radio" name="travel_type" value="Culture">Culture
+
+
+<h2>Travel Schedule</h2><hr>
+
+<label>Travel date:</label>
+<input type="date" name="travel_date"><br><br>
+
+<label>Return date:</label>
+<input type="date" name="return_date"><br><br>
+
+<label>Travel days:</label>
+<input type="number" name="travel_days"><br><br>
+
+<label>Transportation:</label>
+<select name="transport">
+<option>Flight</option>
+<option>Bus</option>
+<option>Car</option>
+<option>Train</option>
+</select><br><br>
+
+
+<h2>Accommodation</h2><hr>
+
+<label>Accommodation:</label>
+<select name="accommodation">
+<option>Hotel</option>
+<option>Resort</option>
+<option>Homestay</option>
+</select><br><br>
+
+<label>Number of Rooms:</label>
+<input type="number" name="rooms"><br><br>
+
+
+<h2>Travelers Information</h2>
+
+<label>Number of travelers:</label>
+<input type="number" name="travelers"><br><br>
+
+<label>Adults:</label>
+<input type="number" name="adults"><br><br>
+
+<label>Child:</label>
+<input type="number" name="child"><br><br>
+
+
+<h2>Specific Preference</h2><hr>
+
+<label>Food preference:</label>
+<input type="radio" name="food" value="Veg">Veg
+<input type="radio" name="food" value="Nonveg">Non-veg<br><br>
+
+<label>Trip activities:</label>
+<input type="checkbox" name="activities" value="Shopping">Shopping
+<input type="checkbox" name="activities" value="Adventure">Adventure
+<input type="checkbox" name="activities" value="Beach">Beach
+<input type="checkbox" name="activities" value="Sightseeing">Sight seeing
+
+
+<h2>Total budget</h2><hr>
+
+<label>Total Budget:</label>
+<input type="number" name="budget" placeholder="enter ur budget"><br><br>
+
+<label>Budget Preference:</label>
+<input type="radio" name="budget_type" value="Low">Low
+<input type="radio" name="budget_type" value="Medium">Medium
+<input type="radio" name="budget_type" value="High">High<br><br>
+
+
+<button type="submit">Submit</button><br><br>
+<button type="reset">Reset</button>
+
+</form>
+
+</div>
+</body>
+</html>

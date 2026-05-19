@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.2/font/bootstrap-icons.min.css"> 
+    <style>
+        .navbar-nav .nav-link:hover {
+    border-bottom: 2px solid blue !important; 
+    
+   }
+   .marginss{
+     margin-top:150px !important;
+     
+   }
+   @keyframes swing {
+        0% { 
+            transform: rotate(0deg);
+         }
+        25% {
+             transform: rotate(50deg);
+             }
+        50% {
+             transform: rotate(60deg);
+             }
+        75% {
+             transform: rotate(-50deg); 
+            }
+        100% {
+             transform: rotate(0deg);
+             }
+    }
+  .swing-animation {
+        animation: swing 3s ease-in-out infinite;
+        transform-origin: top center; 
+    }
+ .custom-underline {
+    display: block;
+    width: 100px;
+    height: 7px;
+    border-bottom: 4px solid blue; 
+    margin: 10px auto 0;
+   }
+
+  
+.img-protection, .img-vibe, .img-efficient,.img-hai,.img-select,.img-hello,.img-wait {
+    display: none;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+section:has(#collapseone.show) .img-protection {
+    display: block !important;
+}
+section:has(#collapsetwo.show) .img-vibe {
+    display: block !important;
+}
+section:has(#collapsethree.show) .img-efficient {
+    display: block !important;
+}
+section:has(#collapsefour.show) .img-hai {
+    display: block !important;
+}
+section:has(#collapsefive.show) .img-hello {
+    display: block !important;
+}
+section:has(#collapsesix.show) .img-wait {
+    display: block !important;
+}
+section:has(#collapseseven.show) .img-select {
+    display: block !important;
+}
+section:has(#collapseeight.show) .img-vibe {
+    display: block !important;
+}
+
+section:has(.accordion-collapse.show) .img-default {
+    display: none;
+}
+
+.card:hover{
+    transform: translatey(-10px);
+    transition: 0.3s;
+    background-color: bisque !important;
+    box-shadow: 2px 2px 2px wheat;
+}
+
+    </style>
+</head>
+<body>
+     
+    <nav class="navbar navbar-expand-lg bg-light navbar-light sticky-top">
+        <div class="navbar-brand">
+            <a href="#" ><img  class="ms-5" src="https://nipponpaint.co.in/wp-content/uploads/2024/09/important-neo-logo.png" width="200px" height="70px"></a>
+        </div>
+        <button class="navbar-toggler" type="button" data-bs-target="#navbar" data-bs-toggle="collapse">
+            <span><i class="navbar-toggler-icon"></i></span>
+       </button>
+       <div class="collapse navbar-collapse justify-content-end me-2 ">
+        <ul class="navbar-nav gap-4">
+            <li class="nav-item "><a class="nav-link active" href="#home">Home</a></li>
+            <li class="nav-item "><a  class="nav-link" href="#solutions">Solutions</a></li>
+            <li class="nav-item "><a class="nav-link" href="#instawalls">instawalls</a></li>
+            <li class="nav-item "><a class="nav-link" href="#discover">Discover</a></li>
+            <li class="nav-item me-4"><a class="nav-link" href="#">Shop</a></li>
+        </ul>
+       </div>
+       <div class="justify-content-end me-5">
+        <a href="#contact"><button class="btn btn-primary rounded-pill px-5 py-2">Contact</button></a>
+       </div>
+       
+    </nav>
+
+
+    <section id="home">
+        <div class="conatainer">
+        <div class="row d-flex flex-row">
+            <div class="col-md-4 marginss">
+                <div class="d-flex flex-column">
+                    
+                    <h1 class="text-primary ms-5">cheerful tones. designed to delight</h1>
+                    <p class="lead ms-5">every home that has one wall that needs some love. that's right, the one you're thinking of.</p>
+                    <p class="lead ms-5">home makeovers made easy with hi-tech products and delightful service from Neo by Nippon Paint</p>
+                    <p class="text-primary ms-5">Relax , while we take care of your home transformation</p>
+                    
+                </div>
+                <button class="btn btn-custom-small btn-primary text-light px-1 py-2 rounded-pill ms-5">Book home consultation</button>
+            </div>
+            <div class="col-md-8 d-flex justify-content-center mt-5">
+                <img  src="https://solvejswings.com/cdn/shop/products/Fernmosschildweb.png?v=1715754573&width=1946" class="swing-animation" width="300px" height="400px">
+            </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="solutions" style="background-color: lightpink;">
+        <h1 class="text-center text-primary mt-5 ">our focus is your convenience</h1>
+        <div class="custom-underline mb-5"></div>
+        <div class="row">
+           <div class="col-md-6 position-relative" style="min-height: 500px;">
+            <img src="https://viva-aqaba.s3.ap-south-1.amazonaws.com/nippon-neo/staging/1600x1600_02_0927d35afb.png" class="img-fluid img-default">
+            <img src="https://www.toypanic.com/Upload/Product/Thumbnail/2310202352517PM_7267982.jpg" class="img-fluid img-protection ms-5 mt-5">
+            <img src="https://nipponpaint.com.sg/wp-content/themes/npstore-theme/assets/images/room-sets/1.png" class="img-fluid img-vibe  collapse ">
+            <img src="https://neo.nipponpaint.co.in/_next/image?url=https%3A%2F%2Fviva-aqaba.s3.ap-south-1.amazonaws.com%2Fnippon-neo%2FImage_7_872adebe40.png&w=640&q=75" class="img-fluid img-efficient collapse">
+            <img src="https://www.toypanic.com/Upload/Product/Thumbnail/94202535955PM_1727139.png" class="img-fluid img-hai collapse">
+            <img src="https://storage.googleapis.com/neo-mini-site-storage/icons_for_website_02_9b9ea9f701_e1e122220a/icons_for_website_02_9b9ea9f701_e1e122220a.png" class="img-fluid img-hello collapse">
+            <img src="https://logos-world.net/wp-content/uploads/2022/10/Nippon-Paint-Logo-1984.png" class="img-fluid img-wait collapse">
+            <img src="https://images.jdmagicbox.com/quickquotes/images_main/kamdhenu-kamoshine-advance-interior-emulsion-paint-blue-20-l-2224782476-l8o8c2b8.png" class="img-fluid img-select collapse" style="width:300px; height:500px !important">
+            <img src="https://nipponpaint.com.sg/wp-content/themes/npstore-theme/assets/images/room-sets/1.png" class="img-fluid img-vibe  collapse ">            
+
+
+
+</div>           
+<div class="col-md-6">
+                <div class="accordion" id="accordionEg">
+                    <div class="accordion-item mb-3">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseone">
+                                expert home protection
+                            </button>
+                        </h2>
+                        <div id="collapseone" class="accordion-collapse collapse show" data-bs-parent="accordionEg">
+                            <div class="accordion-body">
+                                Gemini said Nippon Paint offers premium, durable coatings that combine advanced technology with a wide range of vibrant colors for beautiful finishes
+                            </div>
+                        </div>
+                    </div>
+                 
+                    <div class="accordion-item mb-3">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapsetwo">
+                                colors for every vibe
+                            </button>
+                        </h2>
+                        <div id="collapsetwo" class="accordion-collapse collapse " data-bs-parent="accordionEg">
+                            Their products are designed to provide long-lasting protection and a modern aesthetic for both interior and exterior surfaces.
+                        </div>
+                    </div>
+                
+
+                        <div class="accordion-item mb-3">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapsethree">
+                                expert home protection
+                            </button>
+                        </h2>
+                        <div id="collapsethree" class="accordion-collapse collapse " data-bs-parent="accordionEg">
+                            <div class="accordion-body">
+                                Gemini said Nippon Paint offers premium, durable coatings that combine advanced technology with a wide range of vibrant colors for beautiful finishes
+                            </div>
+                        </div>
+                    </div>
+
+                         <div class="accordion-item mb-3">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapsefour">
+                                expert home protection
+                            </button>
+                        </h2>
+                        <div id="collapsefour" class="accordion-collapse collapse " data-bs-parent="accordionEg">
+                            <div class="accordion-body">
+                                Gemini said Nippon Paint offers premium, durable coatings that combine advanced technology with a wide range of vibrant colors for beautiful finishes
+                            </div>
+                        </div>
+                    </div>
+
+                         <div class="accordion-item mb-3">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapsefive">
+                                expert home protection
+                            </button>
+                        </h2>
+                        <div id="collapsefive" class="accordion-collapse collapse " data-bs-parent="accordionEg">
+                            <div class="accordion-body">
+                                Gemini said Nippon Paint offers premium, durable coatings that combine advanced technology with a wide range of vibrant colors for beautiful finishes
+                            </div>
+                        </div>
+                    </div>
+
+                         <div class="accordion-item mb-3">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapsesix">
+                                expert home protection
+                            </button>
+                        </h2>
+                        <div id="collapsesix" class="accordion-collapse collapse " data-bs-parent="accordionEg">
+                            <div class="accordion-body">
+                                Gemini said Nippon Paint offers premium, durable coatings that combine advanced technology with a wide range of vibrant colors for beautiful finishes
+                            </div>
+                        </div>
+                    </div>
+
+                         <div class="accordion-item mb-3">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseseven">
+                                expert home protection
+                            </button>
+                        </h2>
+                        <div id="collapseseven" class="accordion-collapse collapse " data-bs-parent="accordionEg">
+                            <div class="accordion-body">
+                                Gemini said Nippon Paint offers premium, durable coatings that combine advanced technology with a wide range of vibrant colors for beautiful finishes
+                            </div>
+                        </div>
+                    </div>
+
+                         <div class="accordion-item mb-3">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseeight">
+                                expert home protection
+                            </button>
+                        </h2>
+                        <div id="collapseeight" class="accordion-collapse collapse" data-bs-parent="accordionEg">
+                            <div class="accordion-body">
+                                Gemini said Nippon Paint offers premium, durable coatings that combine advanced technology with a wide range of vibrant colors for beautiful finishes
+                            </div>
+                        </div>
+                    </div>
+
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="instawalls" style="background-color: #f8f7fb;">
+        <div class="container">
+        <h2 class="text-primary text-center mt-5" style="padding-top: 30px;">bespoke solutions </h2>
+            <div class="custom-underline mb-5"> </div>
+        <div class="row">
+            <div class="col-md-6">
+                <div class="container">
+                <div class=" justify-content-center">
+                    <h2 class="text-primary" style="margin-top:110px !important">tailor made for you</h2>
+                    <p class="lead">complete home transformation or mini makeovers? be it ultimate protection for your home or personalizing your space. we have got all the solutions in place for you</p>
+                    <button class="btn btn-primary text-light rounded-pill px-4 py-1">get started</button>
+                </div>
+                </div>
+             </div>
+             <div class="col-md-6">
+                <img src="https://neo.nipponpaint.co.in/_next/image?url=https%3A%2F%2Fviva-aqaba.s3.ap-south-1.amazonaws.com%2Fnippon-neo%2FImage_7_872adebe40.png&w=640&q=75" width="100%" height="500px">
+             </div>
+        </div>
+       </div>
+    </section>
+
+
+    <section id="discover">
+         <h2 class="text-primary text-center mt-5" style="padding-top: 30px;">Discover living beyond beautiful</h2>
+            <div class="custom-underline mb-5"> </div>
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-3">
+                        
+                        <div class="card mb-3" style="background-color: #f8f7fb;">
+                            <img src="https://neo.nipponpaint.co.in/_next/image?url=https%3A%2F%2Fstorage.googleapis.com%2Fneo-mini-site-storage%2Ffreepik_the_style_is_candid_image_photography_with_natural_56661_overlay_e25be0431c%2Ffreepik_the_style_is_candid_image_photography_with_natural_56661_overlay_e25be0431c.png&w=1920&q=75">
+                        
+                            <div class="card-body">
+                                <div class="row">
+                                <div class="col-md-10">
+                                     <div class="card-title">
+                                        <h4 class="text-secondary">Stylish home decor themes for Navaratri</h4>
+                                     </div>
+                                 </div>
+                                 <div class="col-md-2 mt-3">
+                                     <span><i class="bi bi-arrow-right"></i></span>
+                                 </div>
+                                 </div>
+                        
+
+                            <div class="card-text lead">
+                                <p>September 17,2005</p>
+                            </div>
+                        </div>
+                        </div>
+                       </div>
+
+                       <div class="col-md-3">
+                              <div class="card" style="background-color: #f8f7fb;">
+                                <img src="https://neo.nipponpaint.co.in/_next/image?url=https%3A%2F%2Fstorage.googleapis.com%2Fneo-mini-site-storage%2F2150799783_overlay_ab4b73c505%2F2150799783_overlay_ab4b73c505.jpg&w=1920&q=75">
+                                <div class="card-body" >
+                                     <div class="row">
+                                <div class="col-md-10">
+                                     <div class="card-title">
+                                        <h4 class="text-secondary">How to make your dream home reality come true</h4>
+                                     </div>
+                                 </div>
+                                 <div class="col-md-2 mt-3">
+                                     <span><i class="bi bi-arrow-right"></i></span>
+                                 </div>
+                                 </div>
+
+                                 <div class="card-text">
+                                        <p class="lead">September 1,2025</p>
+                                    </div>
+                                </div>
+                              </div>
+                             </div>
+
+                            <div class="col-md-3">
+                              <div class="card" style="background-color: #f8f7fb;">
+                                <img src="https://neo.nipponpaint.co.in/_next/image?url=https%3A%2F%2Fstorage.googleapis.com%2Fneo-mini-site-storage%2F46252_overlay_0bc7784130%2F46252_overlay_0bc7784130.jpg&w=1920&q=75" height="305px">
+                                <div class="card-body" >
+                                    <div class="row">
+                                <div class="col-md-10">
+                                     <div class="card-title">
+                                        <h4 class="text-secondary">Best Paint solution for heat proof terrace flooring</h4>
+                                     </div>
+                                 </div>
+                                 <div class="col-md-2 mt-3">
+                                     <span><i class="bi bi-arrow-right"></i></span>
+                                 </div>
+                                 </div>
+                                    
+
+                                    <div class="card-text">
+                                        <p class="lead">September 1,2025</p>
+                                    </div>
+                                </div>
+                              </div>
+                             </div>
+
+
+                               <div class="col-md-3">
+                              <div class="card" style="background-color: #f8f7fb;">
+                                <img src="https://neo.nipponpaint.co.in/_next/image?url=https%3A%2F%2Fstorage.googleapis.com%2Fneo-mini-site-storage%2Fhand_presenting_model_house_home_loan_campaign_overlay_8a429dd962%2Fhand_presenting_model_house_home_loan_campaign_overlay_8a429dd962.jpg&w=1920&q=75" height="305px">
+                                <div class="card-body">
+                                     <div class="row">
+                                <div class="col-md-10">
+                                     <div class="card-title">
+                                        <h4 class="text-secondary">Strengthen your  walls with dual protection</h4>
+                                     </div>
+                                 </div>
+                                 <div class="col-md-2 mt-3">
+                                     <span><i class="bi bi-arrow-right"></i></span>
+                                 </div>
+                                 </div>
+
+
+                                    <div class="card-text">
+                                        <p class="lead">September 1,2025</p>
+                                    </div>
+                                </div>
+                              </div>
+                             </div>
+
+
+
+                </div>
+                <div class="d-flex justify-content-center m-5" >
+                     <button class="btn btn-primary btn-lg text-light rounded-pill px-4 py-1" style="padding:0 10px;">View All</button>
+                </div>
+            </div>
+    </section>
+
+<section style="background-color: #f8f7fb;">
+     <h1 class="text-primary text-center mt-5" style="padding-top: 30px;">hear it from neo community </h1>
+            <div class="custom-underline mb-5"> </div>
+            <div class="container mb-5 ">
+    <iframe src="https://www.youtube.com/embed/sxHiYuK2FrM?autoplay=1" style="width:100%; height:700px;"></iframe>
+             </div>
+</section>
+
+<section class="mb-5">
+<h1 class="text-primary text-center mt-5" style="padding-top: 30px;">still have questions ? </h1>
+            <div class="custom-underline mb-5"> </div>
+            <div class="container mb-5" style="background-color: #f8f7fb; border-bottom:2px solid red">
+                <div class="row">
+                    <div class="col-md-4">
+                        <h4 class="text-primary">why should you repaint regularly? and why</h4>
+                        <p class="lead">prolongs the lifespan of the property improves indoor air quality enhances the resale and rental value</p>
+                        <button class="btn text-primary ">explore more<i class="bi bi-arrow-right ms-5"></i></button>
+                    </div>
+
+                      <div class="col-md-4">
+                        <h4 class="text-primary">how do existing wall conditions increase rectification costs?</h4>
+                        <p class="lead">services are quoted based on the wall's conditions, so highly damaged walls can increase rectification costs</p>
+                        <button class="btn text-primary ">explore more<i class="bi bi-arrow-right ms-5"></i></button>
+                    </div>
+
+                      <div class="col-md-4">
+                        <h4 class="text-primary">why does postponing painting lead to high repair costs?</h4>
+                        <p class="lead">postponing painting and ignoring wall care can result in a variety of wall damage and eventually higher repair costs.</p>
+                        <button class="btn text-primary ">explore more<i class="bi bi-arrow-right ms-5"></i></button>
+                    </div>
+                </div>
+            </div>
+</section>
+
+
+<section id="contact" class="mt-5">
+    <div class="row">
+        <div class="col-md-6">
+            <div class="container">
+            <h1 class="text-primary text-center">Exciting offers this painting season!</h1>
+            <img src="https://neo.nipponpaint.co.in/_next/image?url=https%3A%2F%2Fviva-aqaba.s3.ap-south-1.amazonaws.com%2Fnippon-neo%2Fproduction%2Fbanner_fc83f2fc79.png&w=2048&q=75" width="100%" >
+            </div>
+            </div>
+            <div class="col-md-6">
+                <form action="submit">
+                    
+                    <div class="container" style="max-width:500px;">
+                        <label class="mt-5">I want my home painted</label><br><br>
+                        <input type="radio" type="button"> repainting under construction / newly constructed<br><br>
+                        <label>type of building</label><br><br>
+                        <input type="radio" type="button"> flat / apartment villa / independent house others<br><br>
+                    <div class="mb-2 mt-3">
+                    <input for="name" class="form-control" placeholder="Name">
+                    </div>
+                    <div class="mb-2 mt-3">
+                    <input for="name" class="form-control" placeholder="Email">
+                    </div>
+                    <div class="mb-2 mt-3">
+                    <input for="name" class="form-control" placeholder="Phone">
+                    </div>
+                    <div class="mb-2 mt-3">
+                    <input for="name" class="form-control" placeholder="City">
+                    </div>
+                    <div class="mb-2 mt-3">
+                    <input for="name" class="form-control" placeholder="Contact">
+                    </div>
+                    <div class="mb-2 mt-3">
+                  <input type="checkbox">  i would like to receive updated on whatapp
+                  </div>
+                   <div class="mb-2 mt-3">
+                  <input type="checkbox">  i agree all terms and condition
+                  </div>
+                  <button class="btn text-light bg-primary rounded-pill mb-5 mt-3">book Now</button>
+                    </div>
+                </form>
+            </div>
+    </div>
+</section>
+
+
+</body>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</html>
+

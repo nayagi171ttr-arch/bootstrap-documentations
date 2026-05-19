@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <style>
+        .haai:hover {
+            color: blue !important;
+            border-top: 2px solid;
+        }
+        .aniup{
+            animation:up 3s alternate;
+        }
+        .anidown{
+            animation:down 4s alternate;
+        }
+        @keyframes up{
+            0%{
+                opacity:0;
+                transform:translateY(-10px);
+            }
+            100%{
+                opacity:1;
+                transform:translateY(0);
+            }
+        }
+        @keyframes down{
+            0%{
+                opacity:0;
+                transform:translateY(10px);
+            }
+            100%{
+                opacity:1;
+                transform:translateY(0);
+            }
+        }
+
+
+    
+        @media (min-width: 992px) {
+            .bgcolor {
+                position: fixed;
+                top: 0;
+                left: 0;
+                height: 100vh;
+                width: 300px;
+                background-color: darkblue;
+                z-index: 1000;
+                overflow-y: auto;
+            }
+            .main-content {
+                margin-left: 300px; 
+            }
+        }
+
+        @media (max-width: 991.98px) {
+            .bgcolor {
+                background-color: darkblue;
+                width: 100%;
+            }
+            .main-content {
+                margin-left: 0;
+            }
+            .navbar-toggler-icon {
+                filter: invert(1); 
+            }
+        }
+
+        .nav-link {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            padding: 10px 20px;
+            color: white !important;
+        }
+
+        .links:hover {
+            color: aqua !important;
+            background-color: brown;
+        }
+    </style>
+</head>
+<body>
+    <div id="nav-cont"></div>
+
+    <nav class="navbar navbar-expand-lg bgcolor p-0">
+        <div class="container-fluid flex-lg-column p-0">
+            
+            <div class="d-flex justify-content-between w-100 d-lg-none p-3">
+                <span class="text-light fw-bold">Ranganayagi</span>
+                <button class="navbar-toggler border-light" type="button" data-bs-toggle="collapse" data-bs-target="#portfolioNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+            </div>
+
+            <div class="collapse navbar-collapse w-100" id="portfolioNav">
+                <div class="d-flex flex-column justify-content-center align-items-center w-100 p-4">
+                    <h2 class="text-light mt-lg-5 mb-lg-5 d-none d-lg-block">Ranganayagi</h2>
+                    <img src="https://media.licdn.com/dms/image/v2/D5635AQGZ-DeDgEZ3Tw/profile-framedphoto-shrink_400_400/B56ZbKX.L7GgAc-/0/1747152004373?e=1776834000&v=beta&t=U9gliQ1PKGx2ejVQMIK2OuBxQgPNjVngTtNZ7S_Y7ZQ" width="150px" height="150px" class="rounded-circle mb-5">
+                    <p class="text-info fw-bold text-center">Hi, my name is Ranganayagi and I'm a junior software engineer. Welcome to my personal website!</p>
+                    
+                    <nav class="nav flex-column w-100">
+                        <a href="index.html" class="nav-link links"><i class="bi bi-person-fill"></i>About</a>
+                        <a href="portfolio.html" class="nav-link links"><i class="bi-laptop"></i>Portfolio</a>
+                        <a href="resume.html" class="nav-link links"><i class="bi-file-earmark-person"></i>Resume</a>
+                        <a href="contact.html" class="nav-link links"><i class="bi bi-envelope-at-fill"></i>Contact</a>
+                    </nav>
+                    <button class="btn btn-dark btn-sm text-light mt-3 mb-3">Hire Me</button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="main-content">
+        <section class="py-5 px-3" style="background-color: #0A192F;">
+            <div class="container">
+                <div class="d-flex flex-column align-items-center text-center">
+                    <h2 class="text-primary fw-bold mb-4 aniup">Portfolio</h2>
+                    <p class="text-light mb-4 mx-auto anidown" style="max-width: 700px;">
+                        Welcome to my online portfolio. I am a web developer and student with a strong interest in building responsive and interactive applications.
+                    </p>
+                    <a href="#" class="btn btn-success px-4">Hire Me</a>
+                </div>
+            </div>
+        </section>
+
+        <nav class="py-4 border-bottom">
+            <div class="container">
+                <div class="d-flex flex-wrap justify-content-center gap-3 gap-md-5">
+                    <a href="portfolio.html" class="text-decoration-none text-light fw-bold haai active">All</a>
+                    <a href="edu.html" class="text-decoration-none text-light fw-bold haai">Education</a>
+                    <a href="projects.html" class="text-decoration-none text-light fw-bold haai">Projects</a>
+                    <a href="techskill.html" class="text-decoration-none text-light fw-bold haai">TechSkills</a>
+                </div>
+            </div>
+        </nav>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

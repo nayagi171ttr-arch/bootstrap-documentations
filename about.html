@@ -1,0 +1,1129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    
+ <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+     <style>
+        .btnhover:hover{
+            transform:translateY(-10px);
+            transition: 0.3s;
+            box-shadow: 0 0 8px lightblue;
+        }
+        .btncolor:hover{
+            transform:translateY(-5px);
+            transition: 0.4s;
+            border-color: blue !important;
+            color:blue !important;
+        }
+
+        
+.animatedown{
+    animation:down 3s ease-in-out;
+}
+@keyframes down {
+    0%{
+        opacity:0;
+        transform:translateY(-50px);
+    }
+    100%{
+        opacity:1;
+        transform:translateY(0);
+    }
+    
+}
+
+.animateup{
+    animation:up 3s ease-in-out;
+}
+@keyframes up {
+    0%{
+        opacity:0;
+        transform:translateY(50px);
+    }
+    100%{
+        opacity:1;
+        transform:translateY(0);
+    }
+    
+}
+
+     .animateleft{
+        animation:left 2s ease-in-out;
+      }
+      .animateright{
+        animation:right 2s ease-in-out;
+      }
+      @keyframes left{
+        0%{
+            opacity:0;
+            transform:translateX(-50px);
+        }
+        100%{
+            opacity:1;
+            transform:translateX(0);
+        }
+      }
+        @keyframes right{
+        0%{
+            opacity:0;
+            transform:translateX(50px);
+        }
+        100%{
+            opacity:1;
+            transform:translateX(0);
+        }
+      }
+
+      .leftimg{
+           position:absolute;
+           top:30%;
+           left:-10%;
+           box-shadow:0 0 5px blue;
+           animation:updown 3s ease-in-out infinite;
+           animation-delay: 0s;
+      }
+      .bottomimg{
+        position:absolute;
+        top:80%;
+        left:-15%;
+        box-shadow:0 0 5px blue;
+         animation:updown 3s ease-in-out infinite;
+          animation-delay: 1s;
+      }
+
+      .rightimg{
+        position:absolute;
+        top:60%;
+        right:-15%;
+        box-shadow:0 0 5px blue;
+         animation:updown 3s ease-in-out infinite;
+          animation-delay: 2s;
+      }
+
+  @keyframes updown {
+  0%, 100% {
+    transform: translateY(-20px); 
+  }
+  50% {
+    transform: translateY(0);
+  }
+}
+
+.imgover{
+   position:absolute;
+   top:60%;
+   left:-15%;
+   border: 2px solid black; 
+   border-radius: 12px; 
+   box-shadow:0 0 4px white;
+}
+.texthover{
+position:absolute;
+top:60%;
+right:90px;
+ 
+   
+box-shadow: 0 0 5px white;
+}
+
+.cardhov:hover{
+    transform: translateY(-10px);
+    transition: 0.3s;
+    border:1px solid blue !important;
+}
+.cardhov:hover .buttons{
+    background-color: blue !important;
+}
+
+.linkhover:hover{
+        color:#5a57d6 !important;
+     }
+
+ .bigimgsrc {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+}
+
+.subimg {
+    width: 45%;
+    max-width: 200px;
+    height: auto;
+    position: absolute;
+    bottom: -20px;
+    left: 0;
+}
+
+
+
+@media (min-width: 992px) {
+    .bigimg {
+        max-width: 600px;
+    }
+    .bigimgsrc{
+       max-width:500px;
+    }
+    .subimg{
+        max-width:200px;
+    }
+    .cont{
+        max-width: 700px;
+    }
+    .contafcarou{
+        max-width:1200px;
+    }
+    .badbtn{
+        margin-left:130px;
+    }
+    .contsize{
+        width:500px;
+        margin-left:100px;
+    }
+    .bigimgs{
+        max-width:350px;
+        max-height:350px;
+    }
+    .emailwid{
+        width:500px;
+    }
+}
+
+@media (max-width: 991px) {
+    .bigimg {
+        max-width: 300px;
+    }
+    .bigimgsrc {
+        max-width: 300px;
+    }
+
+    .subimg {
+        max-width: 120px;
+    }
+
+    .texthover {
+        width: 150px;
+    }
+    .cont{
+        max-width:300px;
+    }
+    .contafcarou{
+        max-width:300px;
+        margin-left:10px;
+        margin-right:10px;
+    }
+    .badbtn{
+        margin-left:10px;
+    }
+    .contsize{
+        width:200px;
+        margin-left:10px !important;
+        margin-right:20px !important;
+    }
+    .bigimgs{
+        max-width:200px;
+        max-height:200px;
+    }
+    .emailwid{
+        width:300px;
+        margin-left:10px !important;
+    }
+}
+
+     </style>
+</head>
+<body>
+<div id="nav-cont" class="sticky-top"></div>
+
+
+<section>
+   <div class="container">
+    <div class="row">
+        <div class="col-md-7 animateleft mb-5">
+                  <div class="d-flex flex-column">
+                    <div class="badge border border-primary rounded-pill" style="margin-top:100px; width:200px;">
+                    <div class="d-flex flex-row">
+                        <i class="bi bi-magic me-2"></i>
+                        <h6 class="text-primary">New Feature Launch</h6>
+                    </div>
+                    </div>
+                    <h1 class="text-light fw-bold display-4 mt-4 mb-4">Accelerate Your Business Growth</h1>
+                    <h5 class="text-light mb-4">Our powerful SaaS platform helps modern teams increase productivity by 40% and reduce operational costs. Join over 10,000+ companies already transforming their workflow.</h5>
+                 <div class="d-flex flex-row">
+                    <button class="btn btn-lg btn-info text-light me-4 btnhover">Start Free Trial</button>
+                    <button class="btn border border-1 text-light btncolor">Watch Demo</button>
+                 </div>  
+                </div>
+          </div>
+
+        <div class="col-md-5 animateright" style="margin-bottom: 90px;">
+            <div class="position-relative imageoverlap">
+         <img src="https://builder.bootstrapmade.com/static/img/misc/misc-17.webp" class="bigimg d-block mx-auto" style="margin-top:100px;">
+         
+         <div class="d-flex flex-row border border-1 border-secondary leftimg bigimg d-block mx-auto" style="width:170px;">
+            <i class="bi bi-graph-up text-light mt-3 me-3 ms-2"></i>
+            <div class="d-flex flex-column">
+                <h5 class="text-light ">+127%</h5>
+                <h6 class="text-primary">Revenue Growth</h6>
+            </div>
+         </div>
+
+          <div class="d-flex flex-row border border-1 border-secondary bottomimg bigimg d-block mx-auto" style="width:170px;">
+            <i class="bi bi-graph-up text-light mt-3 me-3 ms-2"></i>
+            <div class="d-flex flex-column">
+                <h5 class="text-light ">40%</h5>
+                <h6 class="text-primary">Time Saved</h6>
+            </div>
+         </div>
+
+          <div class="d-flex flex-row border border-1 border-secondary rightimg bigimg d-block mx-auto" style="width:170px;">
+            <i class="bi bi-graph-up text-light mt-3 me-3 ms-2"></i>
+            <div class="d-flex flex-column">
+                <h5 class="text-light ">24k</h5>
+                <h6 class="text-primary">Active User</h6>
+            </div>
+         </div>
+
+        </div>
+        </div>
+
+    </div>
+   </div>
+</section>
+
+
+<div class="container mt-5 rounded-3" style="background-color: #1a1b3a;">
+    <div class="row">
+        <div class="col-md-6 animateleft">
+            <div class="d-flex flex-column">
+            <div class="badge text-primary border border-primary rounded-pill fw-bold mb-3 mt-5" style="width:90px;">About Us</div>
+            <h1 class="text-light mb-4">We Build Digital Products That Drive Growth</h1>
+            <h5 class="text-secondary">Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo.</h5>
+          <div class="container rounded-5 mt-4 mb-5 border border-1 cont" style="background-color:#1a1b3a;">
+            <div class="d-flex justify-content-center align-items-center">
+            <div class="row">
+                <div class="col-md-6">
+                     <h1 class="text-light mt-3 text-center">150</h1>
+                <h6 class="text-primary mb-4 text-center">Projects Delivered</h6>
+                </div>
+                    <div class="col-md-6">
+                     <h1 class="text-light mt-3 text-center">85</h1>
+                <h6 class="text-primary mb-4 text-center">Happy Clients</h6>
+                </div>
+                    <div class="col-md-6">
+                     <h1 class="text-light mt-3 text-center">12</h1>
+                <h6 class="text-primary mb-4 text-center">Years of Experience</h6>
+                </div>
+                    <div class="col-md-6">
+                     <h1 class="text-light mt-3 text-center">65</h1>
+                <h6 class="text-primary mb-4 text-center">Client Retention</h6>
+                </div>
+            </div>
+          </div>
+        </div>
+        
+        </div>
+   <div class="d-flex flex-row" style="width:100%;">
+            <i class="bi bi-graph-up text-light mt-3 me-3 ms-2" style="width:90px"></i>
+            <div class="d-flex flex-column">
+                <h4 class="text-light ">Fast Delivery</h4>
+                <h6 class="text-light mb-3">Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit.</h6>
+            </div>
+         </div>
+        
+   <div class="d-flex flex-row" style="width:100%;">
+            <i class="bi bi-graph-up text-light mt-3 me-3 ms-2" style="width:90px"></i>
+            <div class="d-flex flex-column">
+                <h4 class="text-light ">Quality Assured</h4>
+                <h6 class="text-light">Sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt.</h6>
+            </div>
+         </div>
+
+      <div class="d-flex flex-row mt-5 mb-5">
+                    <button class="btn btn-lg btn-info text-light me-4 btnhover">Start Your Project</button>
+                    <button class="btn border border-1 text-light btncolor">View Portgolio</button>
+                 </div>  
+
+        </div>
+
+
+        <div class="col-md-6 animateright">
+            <div class="position-relative">
+                <img src="https://builder.bootstrapmade.com/static/img/about/about-7.webp"  class="mt-5 ms-5 rounded-3 bigimgsrc d-block mx-auto">
+                <img src="https://builder.bootstrapmade.com/static/img/about/about-square-5.webp"  class="imgover subimg">
+                 <div class="d-flex flex-row border border-primary texthover" style="width:250px; background-color: #1a1b3a;">
+            <i class="bi bi-graph-up text-light mt-3 ms-2 " style="width:50px"></i>
+            <div class="d-flex flex-column">
+                <h4 class="text-light">Award Winning</h4>
+                <h6 class="text-light">Digital Agency 2024</h6>
+            </div>
+         </div>
+
+            </div>
+        </div>
+
+
+    </div>
+</div>
+
+
+
+<section>
+    <div class="container">
+        <div class="d-flex flex-column justify-content-center align-items-center mt-5 mb-3">
+   <h3 class="badge rounded-pill border h4 mt-1 mb-2 text-primary" style="width:150px;font-size: 1rem;">SERVICES</h3>
+   <h2 class="text-light mt-4">Check  Our  <span class="text-primary">Services</span></h2>
+   </div>
+   </div>
+
+   <div class="container">
+    <div class="d-flex justify-content-between">
+     <div class="d-flex flex-column">
+        <h3 class="text-light mb-3">Comprehensive Digital Solutions</h3>
+        <h6 class="text-primary  text-center">We deliver end-to-end digital services that drive growth, enhance user experience, and transform</h6>
+           <h6 class="text-primary mb-5 ">  your business vision into reality.</h6>
+     </div>
+     <a href="#" class="text-decoration-none">View Our Services -></a>
+    </div>
+   </div>
+
+</section>
+
+
+<div id="carouselExampleIndicators" class="carousel slide slideonce" data-bs-ride="carousel" data-bs-interval="3000">
+  <ol class="carousel-indicators">
+    <li data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active"></li>
+    <li data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1"></li>
+    <li data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2"></li>
+    <li data-bs-target="#carouselExampleIndicators" data-bs-slide-to="3"></li>
+    <li data-bs-target="#carouselExampleIndicators" data-bs-slide-to="4"></li>
+   
+  </ol>
+  <div class="carousel-inner">
+
+
+<div class="carousel-item active" data-bs-interval="3000">
+<section>
+   <div class="container">
+    <div class="d-flex justify-content-center align-items-center">
+    <div class="card border cardhov mb-5" style="width:400px;background-color: #1a1b3a;">
+        <div class="card-body">
+    <div class="d-flex flex-column">
+        <div class="d-flex flex-row ">
+            <button class="btn btn-dark me-5 buttons"><i class="bi bi-palette text-light" style="font-size: 1.6rem;font-weight: 900;"></i></button>
+            <span class="badge rounded-4 text-light border border-1 px-2 py-1 mt-3 badbtn" style="height: fit-content; width: auto;background-color: orangered;">Most Popular</span>
+        </div>
+        <h3 class="text-light mt-3 mb-1">Brand Identity Design</h3>
+        <h6 class="text-secondary mt-3 mb-1">Create memorable brand experiences with strategic design that resonates with your target audience and sets you apart.</h6>
+        <p class="text-light mt-3">Logo & Visual Identity</p>
+        <p class="text-light">Logo & Visual Identity</p>
+        <p class="text-light mb-3">Logo & Visual Identity</p>
+         <a href="#" class="text-decoration-none">View Our Services -></a>
+    </div>
+      </div>
+    </div>
+    </div>
+   </div>
+
+</section>
+</div>
+
+
+<div class="carousel-item " data-bs-interval="3000">
+<section>
+   <div class="container">
+     <div class="d-flex justify-content-center align-items-center">
+    <div class="card border cardhov mb-5" style="width:400px;background-color: #1a1b3a;">
+        <div class="card-body">
+    <div class="d-flex flex-column">
+        <div class="d-flex flex-row ">
+            <button class="btn btn-dark me-5 buttons"><i class="bi bi-palette text-light" style="font-size: 1.6rem;font-weight: 900;"></i></button>
+            <span class="badge rounded-4 text-light border border-1 px-2 py-1 mt-3 badbtn" style="height: fit-content; width: auto;background-color: orangered;">Most Popular</span>
+        </div>
+        <h3 class="text-light mt-3 mb-1">UI/UX Design</h3>
+        <h6 class="text-secondary mt-3 mb-1">Create memorable brand experiences with strategic design that resonates with your target audience and sets you apart.</h6>
+        <p class="text-light mt-3">Logo & Visual Identity</p>
+        <p class="text-light">Logo & Visual Identity</p>
+        <p class="text-light mb-3">Logo & Visual Identity</p>
+         <a href="#" class="text-decoration-none">View Our Services -></a>
+    </div>
+      </div>
+      </div>
+    </div>
+   </div>
+
+</section>
+</div>
+
+
+<div class="carousel-item " data-bs-interval="3000">
+<section>
+   <div class="container">
+     <div class="d-flex justify-content-center align-items-center">
+    <div class="card border cardhov mb-5" style="width:400px;background-color: #1a1b3a;">
+        <div class="card-body">
+    <div class="d-flex flex-column">
+        <div class="d-flex flex-row ">
+            <button class="btn btn-dark me-5 buttons"><i class="bi bi-palette text-light" style="font-size: 1.6rem;font-weight: 900;"></i></button>
+            <span class="badge rounded-4 text-light border border-1 px-2 py-1 mt-3 badbtn" style="height: fit-content; width: auto;background-color: orangered;">Most Popular</span>
+        </div>
+        <h3 class="text-light mt-3 mb-1">Web Development</h3>
+        <h6 class="text-secondary mt-3 mb-1">Create memorable brand experiences with strategic design that resonates with your target audience and sets you apart.</h6>
+        <p class="text-light mt-3">Logo & Visual Identity</p>
+        <p class="text-light">Logo & Visual Identity</p>
+        <p class="text-light mb-3">Logo & Visual Identity</p>
+         <a href="#" class="text-decoration-none">View Our Services -></a>
+    </div>
+      </div>
+      </div>
+    </div>
+   </div>
+
+</section>
+</div>
+
+
+<div class="carousel-item " data-bs-interval="3000">
+<section>
+   <div class="container">
+     <div class="d-flex justify-content-center align-items-center">
+    <div class="card border cardhov mb-5" style="width:400px;background-color: #1a1b3a;">
+        <div class="card-body">
+    <div class="d-flex flex-column">
+        <div class="d-flex flex-row ">
+            <button class="btn btn-dark me-5 buttons"><i class="bi bi-palette text-light" style="font-size: 1.6rem;font-weight: 900;"></i></button>
+            <span class="badge rounded-4 text-light border border-1 px-2 py-1 mt-3 badbtn" style="height: fit-content; width: auto;background-color: orangered;">Most Popular</span>
+        </div>
+        <h3 class="text-light mt-3 mb-1">Mobile App Design</h3>
+        <h6 class="text-secondary mt-3 mb-1">Create memorable brand experiences with strategic design that resonates with your target audience and sets you apart.</h6>
+        <p class="text-light mt-3">Logo & Visual Identity</p>
+        <p class="text-light">Logo & Visual Identity</p>
+        <p class="text-light mb-3">Logo & Visual Identity</p>
+         <a href="#" class="text-decoration-none">View Our Services -></a>
+    </div>
+      </div>
+      </div>
+    </div>
+   </div>
+
+</section>
+</div>
+
+
+
+<div class="carousel-item " data-bs-interval="3000">
+<section>
+   <div class="container">
+     <div class="d-flex justify-content-center align-items-center">
+    <div class="card border cardhov mb-5" style="width:400px;background-color: #1a1b3a;">
+        <div class="card-body">
+    <div class="d-flex flex-column">
+        <div class="d-flex flex-row ">
+            <button class="btn btn-dark me-5 buttons"><i class="bi bi-palette text-light" style="font-size: 1.6rem;font-weight: 900;"></i></button>
+            <span class="badge rounded-4 text-light border border-1 px-2 py-1 mt-3 badbtn" style="height: fit-content; width: auto;background-color: orangered;">Most Popular</span>
+        </div>
+        <h3 class="text-light mt-3 mb-1">Digital Marketing</h3>
+        <h6 class="text-secondary mt-3 mb-1">Create memorable brand experiences with strategic design that resonates with your target audience and sets you apart.</h6>
+        <p class="text-light mt-3">Logo & Visual Identity</p>
+        <p class="text-light">Logo & Visual Identity</p>
+        <p class="text-light mb-3">Logo & Visual Identity</p>
+         <a href="#" class="text-decoration-none">View Our Services -></a>
+    </div>
+      </div>
+      </div>
+    </div>
+   </div>
+
+</section>
+</div>
+
+<button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+  <span class="carousel-control-prev-icon"></span>
+</button>
+
+<button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+  <span class="carousel-control-next-icon"></span>
+</button>
+</div>
+</div>
+
+
+
+<section class="mb-5">
+    <div class="container rounded-5 border border-primary bg-primary contafcarou">
+        <div class="row">
+            <div class="col-md-7 ms-4">
+                  <span class="badge rounded-4 text-light border border-1 px-2 py-1 mt-5 mb-5" style="height: fit-content;font-size:1.2rem; width: auto;background-color: transparent;">Ready to Start</span>
+                  <h5 class="text-light mb-2">Transform Your Digital Presence Today</h5>
+                  <p class="text-light mb-5">Partner with us to create innovative solutions that drive real business results. Let's build something extraordinary together.</p>
+                </div>
+
+                    <div class="col-md-4">
+               <div class="d-flex flex-row mt-5 mb-5 ">
+                    <button class="btn btn-lg btn-info text-light me-4 btnhover mt-5">Start Your Project</button>
+                    <button class="btn border border-1 text-light btncolor mt-5">View Portgolio</button>
+                 </div> 
+        </div>
+        </div>
+    </div>
+</section>
+
+
+
+<section class="animatedown">
+           <div class="d-flex flex-column justify-content-center align-items-center mt-5 mb-3">
+   <h3 class="badge rounded-pill border h4 mt-1 mb-2 text-primary" style="width:150px;font-size: 1rem;">Why Us?</h3>
+   <h2 class="text-light mt-4">Why <span class="text-primary">Choose Us</span></h2>
+   </div>
+</section>
+
+
+<section class="animatedown">
+    <div class="container">
+    <div class="row">
+        <div class="col-md-6 animateleft">
+      <div class="d-flex flex-column">
+                    <div class="badge border border-primary rounded-pill" style="margin-top:100px; width:200px;">
+                    <div class="d-flex flex-row">
+                        <i class="bi bi-magic me-2"></i>
+                        <h6 class="text-primary">Why Choose Us</h6>
+                    </div>
+                    </div>
+                    <h1 class="text-light fw-bold  mt-4 mb-4">Partner with a Team That Delivers Real Results</h1>
+                    <h5 class="text-secondary mb-4">We don't just create digital experiences—we build solutions that drive measurable growth. Our data-driven approach combines creativity with performance to help your business thrive in the digital landscape.</h5>
+                 <div class="row">
+                   <div class="d-flex flex-row justify-content-between">
+                  <div class="col-md-4 ">
+                     <h1 class="text-light mt-3 text-center">150</h1>
+                <h6 class="text-primary mb-4 text-center">Projects Delivered</h6>
+                </div>
+                    <div class="col-md-4">
+                     <h1 class="text-light mt-3 text-center">98%</h1>
+                <h6 class="text-primary mb-4 text-center">Clients Retention</h6>
+                </div>
+                    <div class="col-md-4">
+                     <h1 class="text-light mt-3 text-center">250</h1>
+                <h6 class="text-primary mb-4 text-center">Avg ROI Increase</h6>
+                </div>
+             </div>
+          </div>
+        </div>
+    </div>
+                
+ <div class="col-md-6 animateright">
+        <img src="https://builder.bootstrapmade.com/static/img/illustration/illustration-18.webp" class="bigimg" style="margin-top:80px;">
+    </div>
+    </div>
+</div>
+</section>
+
+<section class="animateup">
+   <div class="container">
+  <div class="row">
+    <div class="col-md-4">
+        <div class="card border cardhov mb-5" style="background-color: #1a1b3a;">
+        <div class="card-body">
+          <div class="d-flex flex-column">
+           <div class="d-flex flex-row ">
+            <button class="btn btn-dark me-5 buttons"><i class="bi bi-palette text-light" style="font-size: 1.6rem;font-weight: 900;"></i></button>
+         
+        </div>
+        <h3 class="text-light mt-3 mb-1">Digital Marketing</h3>
+        <h6 class="text-secondary mt-3 mb-1">Create memorable brand experiences with strategic design that resonates with your target audience and sets you apart.</h6>
+        <p class="text-light mt-3">Logo & Visual Identity</p>
+        <p class="text-light">Logo & Visual Identity</p>
+        <p class="text-light mb-3">Logo & Visual Identity</p>
+         <a href="#" class="text-decoration-none">View Our Services -></a>
+    </div>
+     </div>
+  </div>
+      </div>
+
+
+       <div class="col-md-4">
+        <div class="card border border-success border-2 cardhov mb-5" style="background-color: #1a1b3a;">
+        <div class="card-body">
+          <div class="d-flex flex-column">
+           <div class="d-flex flex-row ">
+            <button class="btn btn-dark me-5 buttons"><i class="bi bi-palette text-light" style="font-size: 1.6rem;font-weight: 900;"></i></button>
+            <span class="badge rounded-4 text-light border border-1 px-2 py-1 mt-3 badbtn" style="height: fit-content; width: auto;background-color: orangered;">Most Popular</span>
+        </div>
+        <h3 class="text-light mt-3 mb-1">Digital Marketing</h3>
+        <h6 class="text-secondary mt-3 mb-1">Create memorable brand experiences with strategic design that resonates with your target audience and sets you apart.</h6>
+        <p class="text-light mt-3">Logo & Visual Identity</p>
+        <p class="text-light">Logo & Visual Identity</p>
+        <p class="text-light mb-3">Logo & Visual Identity</p>
+         <a href="#" class="text-decoration-none">View Our Services -></a>
+    </div>
+     </div>
+  </div>
+      </div>
+
+
+          <div class="col-md-4">
+        <div class="card border cardhov mb-5" style="background-color: #1a1b3a;">
+        <div class="card-body">
+          <div class="d-flex flex-column">
+           <div class="d-flex flex-row ">
+            <button class="btn btn-dark me-5 buttons"><i class="bi bi-palette text-light" style="font-size: 1.6rem;font-weight: 900;"></i></button>
+         
+        </div>
+        <h3 class="text-light mt-3 mb-1">Digital Marketing</h3>
+        <h6 class="text-secondary mt-3 mb-1">Create memorable brand experiences with strategic design that resonates with your target audience and sets you apart.</h6>
+        <p class="text-light mt-3">Logo & Visual Identity</p>
+        <p class="text-light">Logo & Visual Identity</p>
+        <p class="text-light mb-3">Logo & Visual Identity</p>
+         <a href="#" class="text-decoration-none">View Our Services -></a>
+    </div>
+     </div>
+  </div>
+      </div>
+   </div>
+    </div>
+    </div>
+   </div>
+</section>
+
+
+<section class="animateup">
+    
+    <div class="row">
+        <div class="col-md-5 mb-3">
+        <div class="container rounded  cardhov mb-3 border contsize" style="background-color:#111a2e; ">
+        <div class="d-flex flex-row ">
+            <h4 class="badge bg-primary mt-3 ms-3 mb-3" style="font-size:2rem;">01</h4>
+            <div class="d-flex flex-column ms-4">
+                <h5 class="text-light mt-3">Discovery</h5>
+                <p class="text-secondary">Understanding your goals</p>
+            </div>
+        </div>
+         </div>
+
+                 <div class="container cardhov rounded mb-3  border contsize" style="background-color:#111a2e;">
+        <div class="d-flex flex-row ">
+            <h4 class="badge bg-primary mt-3 ms-3 mb-3" style="font-size:2rem;">02</h4>
+            <div class="d-flex flex-column ms-4">
+                <h5 class="text-light mt-3">Strategy</h5>
+                <p class="text-secondary">Planning the approach</p>
+            </div>
+        </div>
+         </div>
+
+                 <div class="container rounded cardhov border mb-3 contsize" style="background-color:#111a2e;">
+        <div class="d-flex flex-row ">
+            <h4 class="badge bg-primary mt-3 ms-3 mb-3" style="font-size:2rem;">03</h4>
+            <div class="d-flex flex-column ms-4 ">
+                <h5 class="text-light mt-3">Execution</h5>
+                <p class="text-secondary">Bringing ideas to life</p>
+            </div>
+        </div>
+         </div>
+
+                 <div class="container rounded cardhov border contsize" style="background-color:#111a2e;">
+        <div class="d-flex flex-row ">
+            <h4 class="badge bg-primary mt-3 ms-3 mb-3" style="font-size:2rem;">04</h4>
+            <div class="d-flex flex-column ms-4">
+                <h5 class="text-light mt-3">Optimization</h5>
+                <p class="text-secondary">Continuous improvement</p>
+            </div>
+        </div>
+
+        
+         </div>
+
+
+       
+
+    </div>
+
+
+  <div class="col-md-5">
+                <div class="d-flex flex-column">
+                    <h1 class="text-light fw-bold mb-4 ms-4">Our Core Capabilities</h1>
+                    <h5 class="text-secondary mb-4 ms-4">At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupti quos dolores.</h5>
+                 
+                    <div class="d-flex flex-row">
+                        <div>
+                        <i class="bi-check-circle-fill bg-primary rounded-pill px-2 py-2 me-4 mt-5 ms-4"></i>
+                        </div>
+                        <div class="d-flex flex-column">
+                            <h4 class="text-light ">Strategic Planning & Consulting</h4>
+                            <p class="text-secondary">Temporibus autem quibusdam et aut officiis debitis aut rerum necessitatibus saepe eveniet ut et voluptates.</p>
+                        </div>
+                    </div>
+
+                     <div class="d-flex flex-row">
+                        <div>
+                        <i class="bi-check-circle-fill bg-primary rounded-pill px-2 py-2 me-4 mt-5 ms-4"></i>
+                        </div>
+                        <div class="d-flex flex-column">
+                            <h4 class="text-light">Custom Development Solutions</h4>
+                            <p class="text-secondary">Nam libero tempore cum soluta nobis est eligendi optio cumque nihil impedit quo minus id quod maxime.</p>
+                        </div>
+                    </div>
+
+                     <div class="d-flex flex-row">
+                        <div>
+                        <i class="bi-check-circle-fill bg-primary rounded-pill px-2 py-2 me-4 mt-5 ms-4"></i>
+                        </div>
+                        <div class="d-flex flex-column">
+                            <h4 class="text-light">Ongoing Support & Optimization</h4>
+                            <p class="text-secondary mb-5">Itaque earum rerum hic tenetur a sapiente delectus ut aut reiciendis voluptatibus maiores alias.</p>
+                        </div>
+                    </div>
+
+
+                </div>
+               <div class="d-flex flex-row mt-1 mb-5">
+                    <button class="btn btn-lg btn-info text-light me-4 btnhover ms-4">Start Your Project</button>
+                    <button class="btn border border-1 text-light btncolor">View Portgolio</button>
+                 </div>  
+            </div>
+        </div>
+
+
+    </div>
+</section>
+
+
+<section class="animatedown">
+           <div class="d-flex flex-column justify-content-center align-items-center mt-5 mb-3">
+   <h3 class="badge rounded-pill border h4 mt-1 mb-2 text-primary" style="width:150px;font-size: 1rem;">TESTIMONIALS</h3>
+   <h2 class="text-light mt-4">Check our <span class="text-primary"> Testimonials</span></h2>
+   </div>
+</section>
+
+
+
+<div id="carouselExampleIndicatorstwo" class="carousel slide slideonce" data-bs-ride="carousel" data-bs-interval="3000">
+ 
+  <div class="carousel-inner">
+
+
+<div class="carousel-item active" data-bs-interval="3000">
+
+
+<section>
+    <div class="container rounded mb-5" style="background-color: #111a2e;">
+        <div class="row">
+            <div class="col-md-7">
+                <div class="d-flex flex-column">
+                <h5 class="text-light mb-3 mt-5 ">Labore nostrum eos impedit</h5>
+                <p class="text-light">Fugiat enim eram quae cillum dolore dolor amet nulla culpa multos export minim fugiat minim velit minim dolor enim duis veniam ipsum anim magna sunt elit fore quem dolore labore illum veniam.</p>
+                <p class="text-light">Itaque ut explicabo vero occaecati est quam rerum sed. Numquam tempora aut aut quaerat quia illum. Nobis quia autem odit ipsam numquam. Doloribus sit sint corporis eius totam fuga. Hic nostrum suscipit corrupti nam expedita adipisci aut optio.</p>
+               <div class="d-flex flex-row mt-4">
+                <img src="https://builder.bootstrapmade.com/static/img/person/person-f-8.webp" width="60px" height="60px" class="rounded-5">
+                <p class="text-light mt-3 ms-3 mb-5">Matt Brandon</p>
+               </div>
+            </div>
+            </div>
+
+            <div class="col-md-4">
+                <img src="https://builder.bootstrapmade.com/static/img/person/person-f-8.webp"  class="mt-5 ms-5 mb-5 bigimgs">
+            </div>
+
+        </div>
+    </div>
+</section>
+</div>
+
+
+<div class="carousel-item active" data-bs-interval="3000">
+
+
+<section>
+    <div class="container rounded mb-5" style="background-color: #111a2e;">
+        <div class="row">
+            <div class="col-md-7">
+                <div class="d-flex flex-column">
+                <h5 class="text-light mb-3 mt-5 ">Labore nostrum eos impedit</h5>
+                <p class="text-light">Fugiat enim eram quae cillum dolore dolor amet nulla culpa multos export minim fugiat minim velit minim dolor enim duis veniam ipsum anim magna sunt elit fore quem dolore labore illum veniam.</p>
+                <p class="text-light">Itaque ut explicabo vero occaecati est quam rerum sed. Numquam tempora aut aut quaerat quia illum. Nobis quia autem odit ipsam numquam. Doloribus sit sint corporis eius totam fuga. Hic nostrum suscipit corrupti nam expedita adipisci aut optio.</p>
+               <div class="d-flex flex-row mt-4">
+                <img src="https://builder.bootstrapmade.com/static/img/person/person-f-8.webp" width="60px" height="60px" class="rounded-5">
+                <p class="text-light mt-3 ms-3 mb-5">Matt Brandon</p>
+               </div>
+            </div>
+            </div>
+
+            <div class="col-md-4">
+                <img src="https://builder.bootstrapmade.com/static/img/person/person-f-10.webp"  class="mt-5 ms-5 mb-5 bigimgs">
+            </div>
+
+        </div>
+    </div>
+</section>
+</div>
+
+<div class="carousel-item " data-bs-interval="3000">
+
+
+<section>
+    <div class="container rounded mb-5" style="background-color: #111a2e;">
+        <div class="row">
+            <div class="col-md-7">
+                <div class="d-flex flex-column">
+                <h5 class="text-light mb-3 mt-5 ">Labore nostrum eos impedit</h5>
+                <p class="text-light">Fugiat enim eram quae cillum dolore dolor amet nulla culpa multos export minim fugiat minim velit minim dolor enim duis veniam ipsum anim magna sunt elit fore quem dolore labore illum veniam.</p>
+                <p class="text-light">Itaque ut explicabo vero occaecati est quam rerum sed. Numquam tempora aut aut quaerat quia illum. Nobis quia autem odit ipsam numquam. Doloribus sit sint corporis eius totam fuga. Hic nostrum suscipit corrupti nam expedita adipisci aut optio.</p>
+               <div class="d-flex flex-row mt-4">
+                <img src="https://builder.bootstrapmade.com/static/img/person/person-f-8.webp" width="60px" height="60px" class="rounded-5">
+                <p class="text-light mt-3 ms-3 mb-5">Matt Brandon</p>
+               </div>
+            </div>
+            </div>
+
+            <div class="col-md-4">
+                <img src="https://builder.bootstrapmade.com/static/img/person/person-m-9.webp"  class="mt-5 ms-5 mb-5 bigimgs">
+            </div>
+
+        </div>
+    </div>
+</section>
+</div>
+
+
+<div class="carousel-item " data-bs-interval="3000">
+
+
+<section>
+    <div class="container rounded mb-5" style="background-color: #111a2e;">
+        <div class="row">
+            <div class="col-md-7">
+                <div class="d-flex flex-column">
+                <h5 class="text-light mb-3 mt-5 ">Labore nostrum eos impedit</h5>
+                <p class="text-light">Fugiat enim eram quae cillum dolore dolor amet nulla culpa multos export minim fugiat minim velit minim dolor enim duis veniam ipsum anim magna sunt elit fore quem dolore labore illum veniam.</p>
+                <p class="text-light">Itaque ut explicabo vero occaecati est quam rerum sed. Numquam tempora aut aut quaerat quia illum. Nobis quia autem odit ipsam numquam. Doloribus sit sint corporis eius totam fuga. Hic nostrum suscipit corrupti nam expedita adipisci aut optio.</p>
+               <div class="d-flex flex-row mt-4">
+                <img src="https://builder.bootstrapmade.com/static/img/person/person-f-8.webp" width="60px" height="60px" class="rounded-5">
+                <p class="text-light mt-3 ms-3 mb-5">Matt Brandon</p>
+               </div>
+            </div>
+            </div>
+
+            <div class="col-md-4">
+                <img src="https://builder.bootstrapmade.com/static/img/person/person-m-7.webp"  class="mt-5 ms-5 mb-5 bigimgs">
+            </div>
+
+        </div>
+    </div>
+</section>
+</div>
+
+ <ol class="carousel-indicators">
+    <li data-bs-target="#carouselExampleIndicatorstwo" data-bs-slide-to="0" class="active"></li>
+    <li data-bs-target="#carouselExampleIndicatorstwo" data-bs-slide-to="1"></li>
+    <li data-bs-target="#carouselExampleIndicatorstwo" data-bs-slide-to="2"></li>
+    <li data-bs-target="#carouselExampleIndicatorstwo" data-bs-slide-to="3"></li>
+  
+   
+  </ol>
+
+<button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicatorstwo" data-bs-slide="prev">
+  <span class="carousel-control-prev-icon"></span>
+</button>
+
+<button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicatorstwo" data-bs-slide="next">
+  <span class="carousel-control-next-icon"></span>
+</button>
+</div>
+</div>
+
+
+
+<section class="animatedown">
+           <div class="d-flex flex-column justify-content-center align-items-center mt-5 mb-3">
+   <h3 class="badge rounded-pill border h4 mt-1 mb-2 text-primary" style="width:150px;font-size: 1rem;">Contact</h3>
+   <h2 class="text-light mt-4">Need Help? <span class="text-primary"> Contact Us</span></h2>
+   </div>
+</section>
+
+
+
+
+<section>
+    <div class="container">
+        <div class="row">
+            <div class="col-md-6">
+                <div class="d-flex flex-column">
+                <h3 class="badge rounded-pill border h4 mt-5 mb-4 text-primary" style="width:300px;font-size: 1rem;">Let's Build Something Amazing</h3>
+                <h2 class="text-light mb-3">Ready to Transform Your Digital Presence?</h2>
+                <p class="text-secondary">Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo.</p>
+            
+                <div class="container rounded  cardhov mb-3 border emailwid" style="background-color:#111a2e;margin-left:20px;">
+        <div class="d-flex flex-row ">
+          <button class="btn btn-dark me-5 buttons"><i class="bi bi-envelope-fill text-light" style="font-size: 1.6rem;font-weight: 900;"></i></button>
+            <div class="d-flex flex-column ms-4">
+                <h5 class="text-light mt-3">Email</h5>
+                <p class="text-secondary">abcd@gmail.com</p>
+            </div>
+        </div>
+         </div>
+
+                 <div class="container cardhov rounded mb-3  border emailwid" style="background-color:#111a2e;margin-left:20px;">
+        <div class="d-flex flex-row ">
+           <button class="btn btn-dark me-5 buttons"><i class="bi bi-envelope-fill text-light" style="font-size: 1.6rem;font-weight: 900;"></i></button>
+            <div class="d-flex flex-column ms-4">
+                <h5 class="text-light mt-3">Phone</h5>
+                <p class="text-secondary">+1 (555) 234-5678</p>
+            </div>
+        </div>
+         </div>
+
+                 <div class="container rounded cardhov border mb-3 emailwid" style="background-color:#111a2e;;margin-left:20px;">
+        <div class="d-flex flex-row ">
+<button class="btn btn-dark me-5 buttons"><i class="bi bi-envelope-fill text-light" style="font-size: 1.6rem;font-weight: 900;"></i></button>
+            <div class="d-flex flex-column ms-4 ">
+                <h5 class="text-light mt-3">Office</h5>
+                <p class="text-secondary">5632 Market Street, San Francisco, CA 94102</p>
+            </div>
+        </div>
+         </div>
+
+        
+        </div>
+        <div class="container rounded cardhov  mb-3 emailwid" style="background-color:#111a2e;margin-left:20px;">
+        <div class="row">
+                   <div class="d-flex flex-row justify-content-between">
+                  <div class="col-md-4 ">
+                     <h1 class="text-light mt-3 text-center">2.5k</h1>
+                <h6 class="text-primary mb-4 text-center">Clients Happy</h6>
+                </div>
+                    <div class="col-md-4">
+                     <h1 class="text-light mt-3 text-center">4.9/5</h1>
+                <h6 class="text-primary mb-4 text-center">Client Rating</h6>
+                </div>
+                    <div class="col-md-4">
+                     <h1 class="text-light mt-3 text-center">15min</h1>
+                <h6 class="text-primary mb-4 text-center">Avg Response</h6>
+                </div>
+                </div>
+             </div>
+          </div>
+        
+         </div>
+
+
+          <div class="col-md-6">
+            <div class="d-flex flex-column">
+           <div class="container rounded border cardhov  mb-3 mt-5 emailwid" style="background-color:#111a2e;margin-left:20px;">
+            <h2 class="text-light mb-2">Start your Project</h2>
+            <p class="text-light mb-4">Tell us about your project and we'll get back to you with a tailored solution.</p>
+           
+          <form action="submit">
+             <label class="form-label text-light">Name:</label>
+            <input type="text" class="form-control mb-3" style="background-color: #1a1b3a;">
+
+                <label class="form-label text-light">Email Address:</label>
+            <input type="text" class="form-control mb-3" style="background-color: #1a1b3a;">
+
+             <label class="form-label text-light">Subject:</label>
+            <input type="text" class="form-control mb-3" style="background-color: #1a1b3a;">
+              
+
+            <label  class="text-light form-label">Comments:</label>
+              <textarea class="form-control mb-4"   style="height: 100px;background-color: #111a2e;"></textarea>
+  
+           
+          </form>
+          <button class="btn btn-primary mb-3 py-3" style="width:100%;">Send Message</button><hr class="border">
+          <p class="text-info text-center"><small>Your information is secure and will never be shared</small></p>
+        </div>
+        </div>
+            </div>
+
+
+
+</div>
+ </div>
+</div>
+</div>
+</div>
+</section>
+
+
+
+<section style="background-color: #050a18;">
+    <div class="container">
+        <div class="row">
+
+           <div class="col-md-3 mt-5">
+            <a href="#" class="text-decoration-none h3 text-light ">FORMA</a>
+            <p class="text-light mt-3">Cras fermentum odio eu feugiat lide par naso tierra. Justo eget nada terra videa magna derita valies darta donna mare fermentum iaculis eu non diam phasellus.</p>
+           
+                    <div class="d-flex flex-row mb-5 ">
+                        <button class="btn"> <i class="bi bi-instagram text-light  p-2 btnhover"></i></button>
+                        <button class="btn"><i class="bi bi-twitter text-light  p-2 btnhover"></i></button>
+                        <button class="btn"><i class="bi bi-facebook text-light  p-2 btnhover"></i></button>
+                        <button class="btn"><i class="bi bi-linkedin text-light  p-2 btnhover"></i></button>
+                    </div>   
+        
+        </div>
+
+        
+                           <div class="col-md-3">
+                        <div class="d-flex flex-column">
+                <h5 class="text-light mt-5 mb-3">Our Services</h5>
+                <a href="#" class="text-light text-decoration-none mb-2 linkhover">Web Design</a>
+                 <a href="#" class="text-light text-decoration-none mb-2 linkhover">Web Development</a>
+                  <a href="#" class="text-light text-decoration-none mb-2 linkhover">Product Management</a>
+                   <a href="#" class="text-light text-decoration-none mb-2 linkhover">Marketting</a>
+                    <a href="#" class="text-light text-decoration-none mb-2 linkhover">Graphic Design</a>
+                    </div>
+                   </div>
+
+                           <div class="col-md-3">
+                        <div class="d-flex flex-column">
+                <h5 class="text-light mt-5 mb-3">Hic solutasetp</h5>
+                <a href="#" class="text-light text-decoration-none mb-2 linkhover">Molestiae accusamus iure</a>
+                 <a href="#" class="text-light text-decoration-none mb-2 linkhover">Excepturi dignissimos</a>
+                  <a href="#" class="text-light text-decoration-none mb-2 linkhover">Suscipit distinctio</a>
+                   <a href="#" class="text-light text-decoration-none mb-2 linkhover">Dilecta</a>
+                    <a href="#" class="text-light text-decoration-none mb-2 linkhover">Sit quas consectetur</a>
+                    </div>
+                   </div>
+
+
+
+
+            <div class="col-md-3">
+                  <div class="d-flex flex-column">
+                    <h2 class="text-light mt-5 mb-4">Clarity</h2>
+                    <h6 class="text-light">A108 Adam Street</h6>
+                    <h6 class="text-light mb-4">New York, NY 535022</h6>
+                    <h6 class="text-light">Phone: +1 5589 55488 55</h6>
+                    <h6 class="text-light mb-4">Email: info@example.com</h6>
+
+                </div>
+            </div><hr class="border">
+
+            <div class="container mb-5" style="background-color: #1a1b3a;">
+                <div class="d-flex justify-content-center align-items-center">
+                    <h6 class="text-info mb-4 mt-4">© Copyright Forma All Rights Reserved</h6>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+</section>
+
+
+</body>
+<script>
+    fetch('navbar.html')
+    .then(response=>response.text())
+    .then(data=>{document.getElementById("nav-cont").innerHTML=data;
+
+    });
+    </script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</html>
+</html>

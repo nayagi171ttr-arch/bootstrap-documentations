@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+<style>
+
+    body::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+   background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHPndRghSeqTxTilRtPb6GL1LeMwCHSJ-z2A&s');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    z-index: -1; 
+    animation: bg 10s infinite alternate ease-in-out;
+}
+
+@keyframes bg{
+    0% {
+        transform: scale(1);
+    }
+    100% {
+        transform: scale(1.5); 
+    }
+}
+    .animationheader{
+        animation: anima 2s alternate ease-in-out; 
+    }
+    .carhov:hover{
+        transform:translateY(-10px);
+        transition: 0.3s;
+    }
+    @keyframes anima{
+        0%{
+            opacity:0;
+            transform:translateY(-10px);
+        }
+        100%{
+            opacity:1;
+            transform:translateY(0);
+        }
+    }
+
+    @media (min-width: 992px) {
+              .hello{
+                margin-left:300px;
+                margin-top:20px;
+                padding-top:60px;
+              }
+              .headings,.mindevice{
+                margin-left:350px;
+                margin-top:20px;
+              }
+              .pro{
+                margin-top:50px;
+                margin-left:420px;
+              }
+              .tech{
+                margin-left:550px;
+              }
+                 .foot{
+            margin-left:750px;
+            padding:50px 0;
+            margin-bottom: 0;
+        }
+        .btns{
+            margin-left:300px;
+             margin-top:70px;
+             margin-bottom:60px;
+        }
+    }
+    
+     @media(max-width:991px){
+              .hello{
+                margin-left:20px;
+                margin-top:20px;
+                padding-top:50px;
+              }
+              .headings,.mindevice{
+                margin-left:20px;
+                margin-top:20px;
+                
+              }
+              .pro{
+                margin-top:30px;
+                margin-left:20px;
+              }
+              .tech{
+                margin-left:20px;
+              }
+                   .foot{
+            margin-left:10px;
+            padding:30px 0;
+            margin-bottom:0;
+           }
+         .psy{
+            font-size:12px;
+         }
+         .btns{
+            margin-left:20px;
+             margin-top:70px;
+             margin-bottom:60px;
+         }
+     }
+ .aniup{
+            animation:up 2s alternate;
+        }
+        .anidown{
+            animation:down 4s alternate;
+        }
+          .anileft{
+        animation:ani 2s  ease-in-out;
+     }
+     .aniright{
+        animation:anii 3s ease-in-out;
+     }
+        @keyframes ani{
+        0%{
+            opacity:0;
+            transform:translateX(-100px);
+        }
+        100%{
+            opacity:1;
+            transform:translateX(0);
+        }
+     }
+     @keyframes anii{
+        0%{
+            opacity:0;
+            transform:translateX(100px);
+        }
+        100%{
+            opacity:1;
+            transform:translateX(0);
+        }
+     }
+        @keyframes up{
+            0%{
+                opacity:0;
+                transform:translateY(-10px);
+            }
+            100%{
+                opacity:1;
+                transform:translateY(0);
+            }
+        }
+        @keyframes down{
+            0%{
+                opacity:0;
+                transform:translateY(10px);
+            }
+            100%{
+                opacity:1;
+                transform:translateY(0);
+            }
+        }
+
+    
+    
+</style>
+</head>
+<body>
+    <div id="adv-cont"></div>
+
+    <section  class="animationheader hello" style="margin-top:70px; background-image: url('https://pngmagic.com/webp_images/professional-background-images-for-corporate-presentations_1LH.webp');">
+        <div class="d-flex flex-column align-items-center ">
+        <h2 class="text-light mb-4 fw-bold "  >RANGANAYAGI T T R</h2>
+        <h5 class=" mb-4 fw-bold" style="background-color: aqua;">Junior Associate Developer | Currently pursuing an internship</h5>
+        <p class=" fw-bold mb-5 text-center" style="color:bisque">Junior Associate Developer currently pursuing an internship, focused on building responsive web applications and gaining real-world development experience.</p>
+        </div>
+    </section>
+
+    <section class="headings">
+        <div class=" ps-2 border-start border-4 border-primary">
+        <h4 class="text-light fw-bold aniup" >Acadamics</h4>
+        </div>
+    </section>
+
+    <section class="accordion mindevice" id="myaccord">
+        <div class="accordion-item">
+            <h2 class="accordion-header">
+                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#colone">Highest Qualification</button>
+            </h2>
+        <div id="colone" class="accordion-collapse collapse " data-bs-parent="myaccord">
+            <div class="accordion-body">
+                <strong class="text-success mb-3"> Bachelor of Engineering (CSE) with Honors | KLN College of Engineering | 2022 - 2026</strong>
+                <li><strong>Academic Standing:</strong> Currently maintaining a high CGPA of 9.14.</li>
+                <li><strong>Department Rank:</strong> Recognized as the 2nd Rank Holder in the CSE Department, reflecting consistent academic excellence across all semesters.</li>
+                <li><strong>Honors Degree Track:</strong> Pursuing an Honors degree, which involves advanced coursework and specialized technical mastery beyond the standard curriculum.</li>
+
+            </div>
+        </div>
+        </div>
+
+            <div class="accordion-item">
+            <h2 class="accordion-header">
+                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#coltwo">Higher Secondary Education (HSC)</button>
+            </h2>
+        <div id="coltwo" class="accordion-collapse collapse" data-bs-parent="myaccord">
+            <div class="accordion-body">
+                <strong class="text-success mb-3"> St. Joseph Matric Higher Secondary School | 2021 – 2022</strong>
+                <li><strong>Academic Achievement:</strong> Graduated with a distinction score of 88.5%</li>
+                <li><strong>Core Focus:</strong> Built a strong foundation in Mathematics and Science, which paved the way for a Bachelor of Engineering in Computer Science</li>
+                <li><strong>Skill Development:</strong> During this period, developed a keen interest in creative thinking and problem-solving, which are now core parts of my professional toolkit.</li>
+
+            </div>
+        </div>
+        </div>
+
+            <div class="accordion-item">
+            <h2 class="accordion-header">
+                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#colthree">Secondary School Leaving Certificate (SSLC)</button>
+            </h2>
+        <div id="colthree" class="accordion-collapse collapse " data-bs-parent="myaccord">
+            <div class="accordion-body">
+                <strong class="text-success mb-3">St. Joseph Matric Higher Secondary School | 2019 - 2020</strong>
+                <li><strong>Academic Performance:</strong> Achieved an overall score of 80.1%..</li>
+                <li><strong>Foundation:</strong> Established a strong baseline in logical reasoning and analytical skills, which served as the entry point for my future specialization in Computer Science.</li>
+                <li><strong>Communication:</strong> Actively participated in school-level  competitions, beginning the development of  professional communication and public speaking skills.</li>
+            </div>
+        </div>
+        </div>
+    </section>
+
+
+     <section class="headings">
+        <div class=" ps-2 border-start border-4 border-primary">
+        <h4 class="text-light fw-bold" style="margin-left:20px;">Certifications and Learning</h4>
+        </div>
+    </section>
+
+    <section class="mindevice">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-6 mt-4 carhov aniup">
+                   <div class="card" style="background-color: #0A192F;">
+                    <div class="card-title">
+                      <h6 class="text-primary fw-bold text-center mt-3">Java & C Programming </h6>
+                    </div>
+                    
+                    <div class="card-body">
+                        <p class="text-secondary fw-bold">Gained basic knowledge in C and Java programming, including syntax, fundamental programming concepts.
+Developed problem-solving skills and learned to write simple structured programs</p>
+                    </div>
+                    <div class="card-footer">
+                       <h6 class="text-danger text-center">@ SSI Institution</h6>
+                    </div>
+                   </div>
+            </div>
+
+
+              <div class="col-md-6 mt-4 carhov aniup">
+                   <div class="card" style="background-color:#0A192F;">
+                    <div class="card-title">
+                      <h6 class="text-primary fw-bold text-center mt-3">Privacy and Security</h6>
+                    </div>
+                    
+                    <div class="card-body">
+                        <p class="text-secondary fw-bold">Achieved top percentile while learning basics of cybersecurity.
+Gained knowledge of encryption, authentication, network security, and data protection fundamentals.</p>
+                    </div>
+                    <div class="card-footer">
+                       <h6 class="text-danger text-center">NPTEL (Top 5% Percentile)</h6>
+                    </div>
+                   </div>
+            </div>
+
+              <div class="col-md-6 mt-4 carhov anidown">
+                   <div class="card" style="background-color: #0A192F;">
+                    <div class="card-title">
+                      <h6 class="text-primary fw-bold text-center mt-3">Full Stack Upgrade Course</h6>
+                    </div>
+                    
+                    <div class="card-body">
+                        <p class="text-secondary fw-bold">Enhanced basic full-stack development skills using HTML, CSS, and JavaScript.
+Learned fundamentals of building simple responsive web applications and basic backend concepts.</p>
+                    </div>
+                    <div class="card-footer">
+                       <h6 class="text-danger text-center">UPGRADE</h6>
+                    </div>
+                   </div>
+            </div>
+
+              <div class="col-md-6 mt-4 carhov anidown">
+                   <div class="card " style="background-color:#0A192F;">
+                    <div class="card-title">
+                      <h6 class="text-primary fw-bold text-center mt-3">Advanced Distributed Systems</h6>
+                    </div>
+                    
+                    <div class="card-body">
+                        <p class="text-secondary fw-bold">Learned basic concepts of distributed systems including scalability, fault tolerance.
+Understood how large-scale applications operate efficiently across multiple interconnected systems.</p>
+                    </div>
+                    <div class="card-footer">
+                       <h6 class="text-danger text-center">NPTEL</h6>
+                    </div>
+                   </div>
+            </div>
+        </div>
+    </div>
+    </section>
+
+
+    <section class="headings">
+        <div class=" ps-2 border-start border-4 border-primary">
+        <h4 class="text-light fw-bold" style="margin-left:20px;">Projects</h4>
+        </div>
+    </section>
+
+    <section class="pro" >
+        <div class="container-fluid" style="background-color:#0A192F;">
+            <h5 class="text-success fw-bold anileft" >AI Healthcare Voice Chatbot</h5>
+            <li class="text-primary fw-bold aniright" >Built a voice-based AI chatbot to help rural users connect with doctors online.</li>
+            <li class="text-primary fw-bold mb-5 aniright">Developed using HTML, CSS, JavaScript, Spring Boot, and MongoDB for an easy healthcare solution.</li>
+
+            <h5 class="text-success fw-bold anileft" >Smart Shopping Assistant (Machine Learning)</h5>
+            <li class="text-primary fw-bold aniright" >Developed a smart shopping system using ML models like LSTM and Prophet for price prediction.</li>
+            <li class="text-primary fw-bold mb-5 aniright">Provided real-time product recommendations and forecasting through a web platform.</li>
+
+            <h5 class="text-success fw-bold anileft">Student Notes Uploading Web App</h5>
+            <li class="text-primary fw-bold aniright" >Built a secure notes-sharing web app using Firebase Storage and real-time database.</li>
+            <li class="text-primary fw-bold mb-5 aniright">Included user authentication and file upload features for easy access to study materials.</li>
+
+            
+            <h5 class="text-success fw-bold anileft" >AI Content Generator</h5>
+            <li class="text-primary fw-bold aniright" >Built a web-based tool that generates content automatically based on user input.</li>
+            <li class="text-primary fw-bold mb-5 aniright">Helps users quickly create relevant text using AI-based generation techniques.</li>
+            
+        </div>
+    </section>
+
+
+       <section class="headings">
+        <div class=" ps-2 border-start border-4 border-primary">
+        <h4 class="text-light fw-bold" style="margin-left:20px;margin-bottom:40px;">Tech Skills</h4>
+        </div>
+    </section>
+
+    <section class="tech">
+        <div class="skill-box" style="max-width: 700px;">
+            
+            <div class="skill-title mb-3 text-light  anileft">HTML,CSS AND JS</div>
+                <div class="progress aniright ">
+                    <div class="progress-bar-striped progress-bar-animated bg-primary text-center text-light" style="width:90%;">90%</div>
+                </div>
+
+                <div class="skill-title text-light mb-3 mt-3 aniright">JAVA,C,PYTHON</div>
+                <div class="progress aniright ">
+                    <div class="progress-bar-striped progress-bar-animated bg-info text-center text-light" style="width:70%;">70%</div>
+                </div>
+
+                <div class="skill-title mb-3 text-light mt-3 anileft">BOOTSTRAP</div>
+                <div class="progress anileft">
+                    <div class="progress-bar-striped progress-bar-animated bg-success text-center text-light" style="width:95%;">95%</div>
+                </div>
+
+                <div class="skill-title mb-3 fw-bold mt-3 aniright">AI TOOLS</div>
+                <div class="progress aniright">
+                    <div class="progress-bar-striped progress-bar-animated bg-danger text-center text-light" style="width:50%;">50%</div>
+                </div>
+        </div>
+    </section>
+    
+    <section>
+        <div class="d-flex justify-content-center align-items-center">
+    <button class="btn btn-success btns"><a href="Contact.html" class="text-decoration-none text-light">Hire Me</a></button>
+    </div>
+    </section>
+
+    <footer>
+        <p class="text-light fw-bold foot  psy" >Reach me through<strong>ranganayagi2005@gmail.com</strong></p>
+    </footer>
+</body>
+<script>
+    fetch('advnavbar.html')
+      .then(response=>response.text())
+    .then(data=>{document.getElementById("adv-cont").innerHTML=data;
+
+    });
+</script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</html>
